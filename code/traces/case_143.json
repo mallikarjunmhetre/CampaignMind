@@ -1,0 +1,146 @@
+{
+ "case_id": "case_143",
+ "as_of": "2026-02-04",
+ "budget_usd": "145",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1385",
+    "eligible": 1,
+    "cap": 110.0
+   },
+   {
+    "scope_id": "scope_1386",
+    "eligible": 1,
+    "cap": 90.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_1385"
+   },
+   "allocation_usd": 110
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope": {
+    "scope_id": "scope_1386"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_1385"
+   },
+   "spend_usd": 516.95,
+   "qualifying_outcomes": 85,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.08,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "unit": "percent",
+    "value": 7.69,
+    "numerator": 34,
+    "denominator": 442,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope": {
+    "scope_id": "scope_1386"
+   },
+   "spend_usd": 516.95,
+   "qualifying_outcomes": 55,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.4,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "unit": "percent",
+    "value": 7.45,
+    "numerator": 35,
+    "denominator": 470,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_143",
+   "detail": "$145 budget, cutoff 2026-02-04, post publish verification failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1385",
+   "detail": "Northeast placement, spend cap $110"
+  },
+  {
+   "source_id": "scope_1386",
+   "detail": "West Coast placement, spend cap $90"
+  },
+  {
+   "source_id": "delivery_2381",
+   "detail": "ad_113 spent $516.95 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_4998",
+   "detail": "ad_113 produced 85 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_2392",
+   "detail": "post publish verification failure rate for ad_113 was 34 of 442 reviewed"
+  },
+  {
+   "source_id": "ad-limit_500",
+   "detail": "signed cap of $145 for ad_113 in Northeast"
+  },
+  {
+   "source_id": "delivery_2382",
+   "detail": "ad_114 spent $516.95 in West Coast"
+  },
+  {
+   "source_id": "outcome-report_5000",
+   "detail": "ad_114 produced 55 outcomes in West Coast"
+  },
+  {
+   "source_id": "secondary-report_2393",
+   "detail": "post publish verification failure rate for ad_114 was 35 of 470 reviewed"
+  },
+  {
+   "source_id": "ad-limit_499",
+   "detail": "signed cap of $63 for ad_114 in West Coast"
+  },
+  {
+   "source_id": "ad_113",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_113 in Northeast at $110, the best confirmed cost per outcome at $6.08 (85 outcomes on $516.95 of spend). Add ad_114 in West Coast at $35."
+}

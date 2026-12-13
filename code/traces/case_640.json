@@ -1,0 +1,119 @@
+{
+ "case_id": "case_640",
+ "as_of": "2026-11-20",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1458",
+    "eligible": 1,
+    "cap": 120.0
+   },
+   {
+    "scope_id": "scope_1459",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_189",
+   "scope": {
+    "scope_id": "scope_1458"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_189",
+   "scope": {
+    "scope_id": "scope_1458"
+   },
+   "spend_usd": 706.79,
+   "qualifying_outcomes": 196,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.61,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "unit": "percent",
+    "value": 9.09,
+    "numerator": 77,
+    "denominator": 847,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_85",
+   "scope": {
+    "scope_id": "scope_1458"
+   },
+   "spend_usd": 706.79,
+   "qualifying_outcomes": 98,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.21,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "unit": "percent",
+    "value": 9.09,
+    "numerator": 60,
+    "denominator": 660,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_640",
+   "detail": "$120 budget, cutoff 2026-11-20, first order delivery failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1458",
+   "detail": "Hyderabad placement, spend cap $120"
+  },
+  {
+   "source_id": "delivery_2477",
+   "detail": "ad_189 spent $706.79 in Hyderabad"
+  },
+  {
+   "source_id": "outcome-report_5190",
+   "detail": "ad_189 produced 196 outcomes in Hyderabad"
+  },
+  {
+   "source_id": "secondary-report_2488",
+   "detail": "first order delivery failure rate for ad_189 was 77 of 847 reviewed"
+  },
+  {
+   "source_id": "ad_189",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_640",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_189 in Hyderabad at $120, the best confirmed cost per outcome at $3.61 (196 outcomes on $706.79 of spend)."
+}

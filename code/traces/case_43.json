@@ -1,0 +1,110 @@
+{
+ "case_id": "case_43",
+ "as_of": "2026-03-24",
+ "budget_usd": "160",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_333",
+    "eligible": 1,
+    "cap": 160.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_333"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_333"
+   },
+   "spend_usd": 82.98,
+   "qualifying_outcomes": 20,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.15,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "unit": "percent",
+    "value": 7.14,
+    "numerator": 4,
+    "denominator": 56,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_42",
+   "scope": {
+    "scope_id": "scope_333"
+   },
+   "spend_usd": 82.98,
+   "qualifying_outcomes": 11,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.54,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "unit": "percent",
+    "value": 7.41,
+    "numerator": 6,
+    "denominator": 81,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_43",
+   "detail": "$160 budget, cutoff 2026-03-24, eligible fold8 return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_333",
+   "detail": "California placement, spend cap $160"
+  },
+  {
+   "source_id": "delivery_820",
+   "detail": "ad_41 spent $82.98 in California"
+  },
+  {
+   "source_id": "outcome-report_1643",
+   "detail": "ad_41 produced 20 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_889",
+   "detail": "eligible fold8 return rate for ad_41 was 4 of 56 reviewed"
+  },
+  {
+   "source_id": "ad_41",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_41 in California at $160, the best confirmed cost per outcome at $4.15 (20 outcomes on $82.98 of spend)."
+}

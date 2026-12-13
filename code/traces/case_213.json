@@ -1,0 +1,120 @@
+{
+ "case_id": "case_213",
+ "as_of": "2026-04-10",
+ "budget_usd": "135",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_774",
+    "eligible": 1,
+    "cap": 135.0
+   },
+   {
+    "scope_id": "scope_775",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_776",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 6,
+  "outcome_reports_seen": 6,
+  "secondary_reports_seen": 6,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope": {
+    "scope_id": "scope_774"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_58",
+   "scope": {
+    "scope_id": "scope_774"
+   },
+   "spend_usd": 209.01,
+   "qualifying_outcomes": 57,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.67,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "unit": "percent",
+    "value": 9.71,
+    "numerator": 30,
+    "denominator": 309,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_61",
+   "scope": {
+    "scope_id": "scope_774"
+   },
+   "spend_usd": 209.01,
+   "qualifying_outcomes": 33,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.33,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "two_channel_publication_failure_rate",
+    "unit": "percent",
+    "value": 10.53,
+    "numerator": 18,
+    "denominator": 171,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_213",
+   "detail": "$135 budget, cutoff 2026-04-10, two channel publication failure rate limit at 12%"
+  },
+  {
+   "source_id": "scope_774",
+   "detail": "US Eastern placement, spend cap $135"
+  },
+  {
+   "source_id": "delivery_1499",
+   "detail": "ad_58 spent $209.01 in US Eastern"
+  },
+  {
+   "source_id": "outcome-report_3154",
+   "detail": "ad_58 produced 57 outcomes in US Eastern"
+  },
+  {
+   "source_id": "secondary-report_1568",
+   "detail": "two channel publication failure rate for ad_58 was 30 of 309 reviewed"
+  },
+  {
+   "source_id": "ad_58",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_58 in US Eastern at $135, the best confirmed cost per outcome at $3.67 (57 outcomes on $209.01 of spend)."
+}

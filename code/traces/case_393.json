@@ -1,0 +1,119 @@
+{
+ "case_id": "case_393",
+ "as_of": "2026-01-30",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_129",
+    "eligible": 1,
+    "cap": 120.0
+   },
+   {
+    "scope_id": "scope_130",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_144",
+   "scope": {
+    "scope_id": "scope_129"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_144",
+   "scope": {
+    "scope_id": "scope_129"
+   },
+   "spend_usd": 464.45,
+   "qualifying_outcomes": 130,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.57,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 10.89,
+    "numerator": 55,
+    "denominator": 505,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_01",
+   "scope": {
+    "scope_id": "scope_129"
+   },
+   "spend_usd": 464.45,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.74,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 10.71,
+    "numerator": 45,
+    "denominator": 420,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_393",
+   "detail": "$120 budget, cutoff 2026-01-30, kit eligibility rejection rate limit at 12%"
+  },
+  {
+   "source_id": "scope_129",
+   "detail": "New York City placement, spend cap $120"
+  },
+  {
+   "source_id": "delivery_527",
+   "detail": "ad_144 spent $464.45 in New York City"
+  },
+  {
+   "source_id": "outcome-report_1110",
+   "detail": "ad_144 produced 130 outcomes in New York City"
+  },
+  {
+   "source_id": "secondary-report_616",
+   "detail": "kit eligibility rejection rate for ad_144 was 55 of 505 reviewed"
+  },
+  {
+   "source_id": "ad_144",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_393",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_144 in New York City at $120, the best confirmed cost per outcome at $3.57 (130 outcomes on $464.45 of spend)."
+}

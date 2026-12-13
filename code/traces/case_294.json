@@ -1,0 +1,119 @@
+{
+ "case_id": "case_294",
+ "as_of": "2026-03-14",
+ "budget_usd": "145",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_150",
+    "eligible": 1,
+    "cap": 145.0
+   },
+   {
+    "scope_id": "scope_151",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_152",
+   "scope": {
+    "scope_id": "scope_150"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_152",
+   "scope": {
+    "scope_id": "scope_150"
+   },
+   "spend_usd": 621.54,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.84,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "unit": "percent",
+    "value": 8.66,
+    "numerator": 33,
+    "denominator": 381,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_150"
+   },
+   "spend_usd": 621.54,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.97,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "unit": "percent",
+    "value": 8.57,
+    "numerator": 21,
+    "denominator": 245,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_294",
+   "detail": "$145 budget, cutoff 2026-03-14, number transfer failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_150",
+   "detail": "Dallas\u2013Fort Worth placement, spend cap $145"
+  },
+  {
+   "source_id": "delivery_559",
+   "detail": "ad_152 spent $621.54 in Dallas\u2013Fort Worth"
+  },
+  {
+   "source_id": "outcome-report_1174",
+   "detail": "ad_152 produced 162 outcomes in Dallas\u2013Fort Worth"
+  },
+  {
+   "source_id": "secondary-report_649",
+   "detail": "number transfer failure rate for ad_152 was 33 of 381 reviewed"
+  },
+  {
+   "source_id": "ad_152",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_294",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_152 in Dallas\u2013Fort Worth at $145, the best confirmed cost per outcome at $3.84 (162 outcomes on $621.54 of spend)."
+}

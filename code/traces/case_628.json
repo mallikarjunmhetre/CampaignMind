@@ -1,0 +1,152 @@
+{
+ "case_id": "case_628",
+ "as_of": "2026-07-01",
+ "budget_usd": "160",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1449",
+    "eligible": 1,
+    "cap": 160.0
+   },
+   {
+    "scope_id": "scope_1450",
+    "eligible": 1,
+    "cap": 100.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_1449"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_1449"
+   },
+   "spend_usd": 898.9,
+   "qualifying_outcomes": 230,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.91,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "unit": "percent",
+    "value": 6.67,
+    "numerator": 35,
+    "denominator": 525,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_84",
+   "scope": {
+    "scope_id": "scope_1449"
+   },
+   "spend_usd": 898.9,
+   "qualifying_outcomes": 310,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 2.9,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "unit": "percent",
+    "value": 14.95,
+    "numerator": 80,
+    "denominator": 535,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": false
+   }
+  },
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_1450"
+   },
+   "spend_usd": 898.9,
+   "qualifying_outcomes": 160,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.62,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "unit": "percent",
+    "value": 7.89,
+    "numerator": 48,
+    "denominator": 608,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_628",
+   "detail": "$160 budget, cutoff 2026-07-01, substitution rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1449",
+   "detail": "Atlanta placement, spend cap $160"
+  },
+  {
+   "source_id": "scope_1450",
+   "detail": "Chicago placement, spend cap $100"
+  },
+  {
+   "source_id": "delivery_2462",
+   "detail": "ad_81 spent $898.9 in Atlanta"
+  },
+  {
+   "source_id": "outcome-report_5160",
+   "detail": "ad_81 produced 230 outcomes in Atlanta"
+  },
+  {
+   "source_id": "secondary-report_2473",
+   "detail": "substitution rate for ad_81 was 35 of 525 reviewed"
+  },
+  {
+   "source_id": "ad-limit_620",
+   "detail": "signed cap of $160 for ad_81 in Atlanta"
+  },
+  {
+   "source_id": "secondary-report_2475",
+   "detail": "ad_84 in Atlanta reached 14.95% against the 10% limit"
+  },
+  {
+   "source_id": "ad_81",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_81 in Atlanta at $160, the best confirmed cost per outcome at $3.91 (230 outcomes on $898.9 of spend). ad_84 in Atlanta is out: 14.95% against the 10% limit."
+}

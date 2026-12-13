@@ -1,0 +1,129 @@
+{
+ "case_id": "case_49",
+ "as_of": "2026-05-22",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_666",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_667",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_668",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_669",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 4,
+  "secondary_reports_seen": 4,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_666"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_666"
+   },
+   "spend_usd": 382.88,
+   "qualifying_outcomes": 64,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.98,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "unit": "percent",
+    "value": 7.59,
+    "numerator": 24,
+    "denominator": 316,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_668"
+   },
+   "spend_usd": 382.88,
+   "qualifying_outcomes": 44,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 8.7,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "unit": "percent",
+    "value": 6.76,
+    "numerator": 20,
+    "denominator": 296,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_49",
+   "detail": "$150 budget, cutoff 2026-05-22, invalid campaign code rate limit at 10%"
+  },
+  {
+   "source_id": "scope_666",
+   "detail": "Parbhani placement, spend cap $150"
+  },
+  {
+   "source_id": "scope_668",
+   "detail": "Nashik placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_1335",
+   "detail": "ad_72 spent $382.88 in Parbhani"
+  },
+  {
+   "source_id": "outcome-report_2811",
+   "detail": "ad_72 produced 64 outcomes in Parbhani"
+  },
+  {
+   "source_id": "secondary-report_1404",
+   "detail": "invalid campaign code rate for ad_72 was 24 of 316 reviewed"
+  },
+  {
+   "source_id": "ad_72",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_72 in Parbhani at $150, the best confirmed cost per outcome at $5.98 (64 outcomes on $382.88 of spend)."
+}

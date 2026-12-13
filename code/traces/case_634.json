@@ -1,0 +1,110 @@
+{
+ "case_id": "case_634",
+ "as_of": "2026-11-04",
+ "budget_usd": "155",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_653",
+    "eligible": 1,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_37",
+   "scope": {
+    "scope_id": "scope_653"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_37",
+   "scope": {
+    "scope_id": "scope_653"
+   },
+   "spend_usd": 94.36,
+   "qualifying_outcomes": 19,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.97,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "unit": "percent",
+    "value": 6.19,
+    "numerator": 6,
+    "denominator": 97,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_38",
+   "scope": {
+    "scope_id": "scope_653"
+   },
+   "spend_usd": 94.36,
+   "qualifying_outcomes": 10,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.44,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "unit": "percent",
+    "value": 5.49,
+    "numerator": 5,
+    "denominator": 91,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_634",
+   "detail": "$155 budget, cutoff 2026-11-04, invalid estimate rate limit at 8%"
+  },
+  {
+   "source_id": "scope_653",
+   "detail": "California placement, spend cap none stated"
+  },
+  {
+   "source_id": "delivery_1310",
+   "detail": "ad_37 spent $94.36 in California"
+  },
+  {
+   "source_id": "outcome-report_2761",
+   "detail": "ad_37 produced 19 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_1379",
+   "detail": "invalid estimate rate for ad_37 was 6 of 97 reviewed"
+  },
+  {
+   "source_id": "ad_37",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_37 in California at $155, the best confirmed cost per outcome at $4.97 (19 outcomes on $94.36 of spend)."
+}

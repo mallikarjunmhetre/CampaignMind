@@ -1,0 +1,174 @@
+{
+ "case_id": "case_183",
+ "as_of": "2026-12-19",
+ "budget_usd": "125",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_749",
+    "eligible": 1,
+    "cap": 125.0
+   },
+   {
+    "scope_id": "scope_750",
+    "eligible": 1,
+    "cap": 0.0
+   },
+   {
+    "scope_id": "scope_751",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 6,
+  "outcome_reports_seen": 6,
+  "secondary_reports_seen": 6,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_749"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_749"
+   },
+   "spend_usd": 606.42,
+   "qualifying_outcomes": 132,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 2825.58,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 3.57,
+    "numerator": 12,
+    "denominator": 336,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_750"
+   },
+   "spend_usd": 606.42,
+   "qualifying_outcomes": 156,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 3449.58,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 4.55,
+    "numerator": 18,
+    "denominator": 396,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_749"
+   },
+   "spend_usd": 606.42,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 1577.58,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 5.88,
+    "numerator": 18,
+    "denominator": 306,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_750"
+   },
+   "spend_usd": 606.42,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 1421.58,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 6.02,
+    "numerator": 60,
+    "denominator": 996,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_183",
+   "detail": "$125 budget, cutoff 2026-12-19, late gift delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_749",
+   "detail": "Northeast placement, spend cap $125"
+  },
+  {
+   "source_id": "scope_750",
+   "detail": "Northeast placement, spend cap $0"
+  },
+  {
+   "source_id": "delivery_1461",
+   "detail": "ad_50 spent $606.42 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_3074",
+   "detail": "ad_50 produced 132 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1530",
+   "detail": "late gift delivery rate for ad_50 was 12 of 336 reviewed"
+  },
+  {
+   "source_id": "ad_50",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_50 in Northeast at $125: 132 outcomes are worth $2825.58 net on $606.42 of spend."
+}

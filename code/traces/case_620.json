@@ -1,0 +1,167 @@
+{
+ "case_id": "case_620",
+ "as_of": "2026-09-16",
+ "budget_usd": "140",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1068",
+    "eligible": 1,
+    "cap": 70.0
+   },
+   {
+    "scope_id": "scope_1069",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1068"
+   },
+   "allocation_usd": 70
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1069"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 35.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1068"
+   },
+   "spend_usd": 700.8,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.84,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 2.61,
+    "numerator": 24,
+    "denominator": 920,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_1069"
+   },
+   "spend_usd": 744.56,
+   "qualifying_outcomes": 48,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 15.51,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 1.89,
+    "numerator": 8,
+    "denominator": 424,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_63",
+   "scope": {
+    "scope_id": "scope_1068"
+   },
+   "spend_usd": 700.8,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.73,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 2.56,
+    "numerator": 8,
+    "denominator": 312,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_620",
+   "detail": "$140 budget, cutoff 2026-09-16, install eligibility rejection rate limit at 5%"
+  },
+  {
+   "source_id": "scope_1068",
+   "detail": "designated area A placement, spend cap $70"
+  },
+  {
+   "source_id": "scope_1069",
+   "detail": "designated area B placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1943",
+   "detail": "ad_64 spent $700.8 in designated area A"
+  },
+  {
+   "source_id": "outcome-report_4084",
+   "detail": "ad_64 produced 120 outcomes in designated area A"
+  },
+  {
+   "source_id": "secondary-report_2012",
+   "detail": "install eligibility rejection rate for ad_64 was 24 of 920 reviewed"
+  },
+  {
+   "source_id": "ad-limit_474",
+   "detail": "signed cap of $70 for ad_64 in designated area A"
+  },
+  {
+   "source_id": "delivery_1944",
+   "detail": "ad_64 spent $744.56 in designated area B"
+  },
+  {
+   "source_id": "outcome-report_4086",
+   "detail": "ad_64 produced 48 outcomes in designated area B"
+  },
+  {
+   "source_id": "secondary-report_2013",
+   "detail": "install eligibility rejection rate for ad_64 was 8 of 424 reviewed"
+  },
+  {
+   "source_id": "ad_64",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_64 in designated area A at $70, the best confirmed cost per outcome at $5.84 (120 outcomes on $700.8 of spend). Add ad_64 in designated area B at $35. The remaining $35 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

@@ -1,0 +1,142 @@
+{
+ "case_id": "case_520",
+ "as_of": "2026-06-04",
+ "budget_usd": "130",
+ "objective": "max_confirmed_outcomes",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_596",
+    "eligible": 1,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_597",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_12",
+   "scope": {
+    "scope_id": "scope_596"
+   },
+   "allocation_usd": 60
+  },
+  {
+   "ad_variant_id": "ad_13",
+   "scope": {
+    "scope_id": "scope_596"
+   },
+   "allocation_usd": 70
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_12",
+   "scope": {
+    "scope_id": "scope_596"
+   },
+   "spend_usd": 811.3,
+   "qualifying_outcomes": 119,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 119,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 7.14,
+    "numerator": 35,
+    "denominator": 490,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_13",
+   "scope": {
+    "scope_id": "scope_596"
+   },
+   "spend_usd": 811.3,
+   "qualifying_outcomes": 91,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 91,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 7.89,
+    "numerator": 63,
+    "denominator": 798,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_520",
+   "detail": "$130 budget, cutoff 2026-06-04, seven day uninstall rate limit at 10%"
+  },
+  {
+   "source_id": "scope_596",
+   "detail": "Seattle placement, spend cap none stated"
+  },
+  {
+   "source_id": "delivery_1222",
+   "detail": "ad_12 spent $811.3 in Seattle"
+  },
+  {
+   "source_id": "outcome-report_2557",
+   "detail": "ad_12 produced 119 outcomes in Seattle"
+  },
+  {
+   "source_id": "secondary-report_1291",
+   "detail": "seven day uninstall rate for ad_12 was 35 of 490 reviewed"
+  },
+  {
+   "source_id": "ad-limit_722",
+   "detail": "signed cap of $60 for ad_12 in Seattle"
+  },
+  {
+   "source_id": "delivery_1221",
+   "detail": "ad_13 spent $811.3 in Seattle"
+  },
+  {
+   "source_id": "outcome-report_2558",
+   "detail": "ad_13 produced 91 outcomes in Seattle"
+  },
+  {
+   "source_id": "secondary-report_1290",
+   "detail": "seven day uninstall rate for ad_13 was 63 of 798 reviewed"
+  },
+  {
+   "source_id": "ad-limit_724",
+   "detail": "signed cap of $123 for ad_13 in Seattle"
+  },
+  {
+   "source_id": "ad_12",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_12 in Seattle at $60: it has the most confirmed outcomes (119) among the ads that clear the limit. Add ad_13 in Seattle at $70."
+}

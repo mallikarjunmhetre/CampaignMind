@@ -1,0 +1,119 @@
+{
+ "case_id": "case_346",
+ "as_of": "2026-09-25",
+ "budget_usd": "125",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_504",
+    "eligible": 1,
+    "cap": 125.0
+   },
+   {
+    "scope_id": "scope_505",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_504"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_504"
+   },
+   "spend_usd": 899.19,
+   "qualifying_outcomes": 153,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 396.85,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 7.0,
+    "numerator": 14,
+    "denominator": 200,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_504"
+   },
+   "spend_usd": 899.19,
+   "qualifying_outcomes": 207,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 289.4,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 7.14,
+    "numerator": 26,
+    "denominator": 364,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_346",
+   "detail": "$125 budget, cutoff 2026-09-25, eligible air monarch iv return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_504",
+   "detail": "California placement, spend cap $125"
+  },
+  {
+   "source_id": "delivery_1082",
+   "detail": "ad_93 spent $899.19 in California"
+  },
+  {
+   "source_id": "outcome-report_2246",
+   "detail": "ad_93 produced 153 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_1151",
+   "detail": "eligible air monarch iv return rate for ad_93 was 14 of 200 reviewed"
+  },
+  {
+   "source_id": "ad-limit_754",
+   "detail": "signed cap of $125 for ad_93 in California"
+  },
+  {
+   "source_id": "ad_93",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_93 in California at $125: 153 outcomes are worth $396.85 net on $899.19 of spend."
+}

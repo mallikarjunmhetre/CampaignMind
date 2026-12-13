@@ -1,0 +1,119 @@
+{
+ "case_id": "case_358",
+ "as_of": "2026-11-13",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_509",
+    "eligible": 1,
+    "cap": 130.0
+   },
+   {
+    "scope_id": "scope_510",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_509"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_140",
+   "scope": {
+    "scope_id": "scope_509"
+   },
+   "spend_usd": 496.0,
+   "qualifying_outcomes": 90,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.51,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "correct_practice_org_share_of_workflow_starts",
+    "unit": "percent",
+    "value": 84.44,
+    "numerator": 76,
+    "denominator": 90,
+    "status": "confirmed",
+    "limit": 82.0,
+    "operator": ">=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_139",
+   "scope": {
+    "scope_id": "scope_509"
+   },
+   "spend_usd": 496.0,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.13,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "correct_practice_org_share_of_workflow_starts",
+    "unit": "percent",
+    "value": 78.16,
+    "numerator": 68,
+    "denominator": 87,
+    "status": "confirmed",
+    "limit": 82.0,
+    "operator": ">=",
+    "meets_limit": false
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_358",
+   "detail": "$130 budget, cutoff 2026-11-13, correct practice org share of workflow starts limit at 82%"
+  },
+  {
+   "source_id": "scope_509",
+   "detail": "Northeast placement, spend cap $130"
+  },
+  {
+   "source_id": "delivery_1090",
+   "detail": "ad_140 spent $496 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_2265",
+   "detail": "ad_140 produced 90 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_2521",
+   "detail": "correct practice org share of workflow starts for ad_140 was 76 of 90 reviewed"
+  },
+  {
+   "source_id": "secondary-report_2520",
+   "detail": "ad_139 in Northeast reached 78.16% against the 82% limit"
+  },
+  {
+   "source_id": "ad_140",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_140 in Northeast at $130, the best confirmed cost per outcome at $5.51 (90 outcomes on $496 of spend). ad_139 in Northeast is out: 78.16%, below the 82% minimum."
+}

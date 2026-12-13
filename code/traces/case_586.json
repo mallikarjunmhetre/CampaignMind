@@ -1,0 +1,142 @@
+{
+ "case_id": "case_586",
+ "as_of": "2026-04-24",
+ "budget_usd": "155",
+ "objective": "max_confirmed_outcomes",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_638",
+    "eligible": 1,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_639",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_638"
+   },
+   "allocation_usd": 73
+  },
+  {
+   "ad_variant_id": "ad_75",
+   "scope": {
+    "scope_id": "scope_638"
+   },
+   "allocation_usd": 82
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_638"
+   },
+   "spend_usd": 454.8,
+   "qualifying_outcomes": 120,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 120,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "unit": "percent",
+    "value": 15.31,
+    "numerator": 60,
+    "denominator": 392,
+    "status": "confirmed",
+    "limit": 18.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_75",
+   "scope": {
+    "scope_id": "scope_638"
+   },
+   "spend_usd": 454.8,
+   "qualifying_outcomes": 96,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 96,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "unit": "percent",
+    "value": 15.66,
+    "numerator": 65,
+    "denominator": 415,
+    "status": "confirmed",
+    "limit": 18.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_586",
+   "detail": "$155 budget, cutoff 2026-04-24, dealer no show rate limit at 18%"
+  },
+  {
+   "source_id": "scope_638",
+   "detail": "Greater London placement, spend cap none stated"
+  },
+  {
+   "source_id": "delivery_1288",
+   "detail": "ad_76 spent $454.8 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_2707",
+   "detail": "ad_76 produced 120 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_1357",
+   "detail": "dealer no show rate for ad_76 was 60 of 392 reviewed"
+  },
+  {
+   "source_id": "ad-limit_730",
+   "detail": "signed cap of $73 for ad_76 in Greater London"
+  },
+  {
+   "source_id": "delivery_1287",
+   "detail": "ad_75 spent $454.8 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_2708",
+   "detail": "ad_75 produced 96 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_1356",
+   "detail": "dealer no show rate for ad_75 was 65 of 415 reviewed"
+  },
+  {
+   "source_id": "ad-limit_728",
+   "detail": "signed cap of $139 for ad_75 in Greater London"
+  },
+  {
+   "source_id": "ad_76",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_76 in Greater London at $73: it has the most confirmed outcomes (120) among the ads that clear the limit. Add ad_75 in Greater London at $82."
+}

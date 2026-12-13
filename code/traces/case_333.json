@@ -1,0 +1,123 @@
+{
+ "case_id": "case_333",
+ "as_of": "2026-05-19",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1413",
+    "eligible": 1,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_1414",
+    "eligible": 1,
+    "cap": 150.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_1413"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_72",
+   "scope": {
+    "scope_id": "scope_1413"
+   },
+   "spend_usd": 677.65,
+   "qualifying_outcomes": 130,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.21,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "unit": "percent",
+    "value": 8.0,
+    "numerator": 30,
+    "denominator": 375,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1414"
+   },
+   "spend_usd": 677.65,
+   "qualifying_outcomes": 100,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.78,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "unit": "percent",
+    "value": 9.09,
+    "numerator": 15,
+    "denominator": 165,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_333",
+   "detail": "$150 budget, cutoff 2026-05-19, invalid campaign code rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1413",
+   "detail": "Parbhani placement, spend cap none stated"
+  },
+  {
+   "source_id": "scope_1414",
+   "detail": "Nashik placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_2418",
+   "detail": "ad_72 spent $677.65 in Parbhani"
+  },
+  {
+   "source_id": "outcome-report_5072",
+   "detail": "ad_72 produced 130 outcomes in Parbhani"
+  },
+  {
+   "source_id": "secondary-report_2429",
+   "detail": "invalid campaign code rate for ad_72 was 30 of 375 reviewed"
+  },
+  {
+   "source_id": "ad-limit_552",
+   "detail": "signed cap of $150 for ad_72 in Parbhani"
+  },
+  {
+   "source_id": "ad_72",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_72 in Parbhani at $150, the best confirmed cost per outcome at $5.21 (130 outcomes on $677.65 of spend)."
+}

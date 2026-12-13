@@ -1,0 +1,119 @@
+{
+ "case_id": "case_147",
+ "as_of": "2026-01-17",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_391",
+    "eligible": 1,
+    "cap": 130.0
+   },
+   {
+    "scope_id": "scope_392",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_391"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_391"
+   },
+   "spend_usd": 307.44,
+   "qualifying_outcomes": 56,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.49,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "unit": "percent",
+    "value": 18.0,
+    "numerator": 18,
+    "denominator": 100,
+    "status": "confirmed",
+    "limit": 20.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_391"
+   },
+   "spend_usd": 307.44,
+   "qualifying_outcomes": 76,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.05,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "unit": "percent",
+    "value": 21.0,
+    "numerator": 42,
+    "denominator": 200,
+    "status": "confirmed",
+    "limit": 20.0,
+    "operator": "<=",
+    "meets_limit": false
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_147",
+   "detail": "$130 budget, cutoff 2026-01-17, qualified demo no show rate limit at 20%"
+  },
+  {
+   "source_id": "scope_391",
+   "detail": "Northeast placement, spend cap $130"
+  },
+  {
+   "source_id": "delivery_910",
+   "detail": "ad_55 spent $307.44 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_1850",
+   "detail": "ad_55 produced 56 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_979",
+   "detail": "qualified demo no show rate for ad_55 was 18 of 100 reviewed"
+  },
+  {
+   "source_id": "secondary-report_978",
+   "detail": "ad_54 in Northeast reached 21% against the 20% limit"
+  },
+  {
+   "source_id": "ad_55",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_55 in Northeast at $130, the best confirmed cost per outcome at $5.49 (56 outcomes on $307.44 of spend). ad_54 in Northeast is out: 21% against the 20% limit."
+}

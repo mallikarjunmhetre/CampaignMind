@@ -1,0 +1,128 @@
+## 2026-12-12T19:16:00+05:30 SESSION START
+tool=VS Code and Windows PowerShell
+model=Claude chat assistant for guidance; all code run locally
+Repo Root: C:\Users\Mallikarjun\OneDrive\Desktop\hackerrank-orchestrate-december26
+Branch: main
+Worktree: main
+Parent Agent: none
+
+## 2026-12-12T19:17:00+05:30 Repository cloned
+User Prompt:
+I need the contest repository on my laptop.
+Agent Response Summary:
+Cloned the official contest repository and confirmed the dataset folder was present.
+Actions:
+- Ran git clone https://github.com/interviewstreet/hackerrank-orchestrate-december26
+- Confirmed the checkout finished with 479 objects received
+Context:
+tool=Windows PowerShell
+model=Claude chat assistant for guidance
+
+## 2026-12-12T19:20:00+05:30 First look at a request
+User Prompt:
+Show me the fields of one sample request.
+Agent Response Summary:
+Printed the 37 sample requests and the full field list of the first one, then went through what each field means: the cutoff, the budget, the objective, the qualifying outcome, and the secondary metric with its operator and limit.
+Actions:
+- Ran a python one-liner to print the sample request count and the fields of the first row
+- Read case_id, campaign_id, question, as_of, decision_deadline, budget_usd, objective, success_event, secondary_metric, secondary_operator, secondary_limit_pct
+Context:
+tool=VS Code terminal
+model=Claude chat assistant for guidance
+files=dataset/sample_marketing_requests.csv
+
+## 2026-12-12T20:00:00+05:30 Data map
+User Prompt:
+Show me what tables each database has.
+Agent Response Summary:
+Listed the tables in all eight SQLite files, then printed the case_scopes rows for case_01 and confirmed the two markets and their spend caps.
+Actions:
+- Ran a python one-liner listing sqlite_master entries for every .sqlite file in dataset/
+- Ran a second one-liner printing the case_scopes row for case_01
+- Confirmed scope_29 Seattle eligible with cap 110, and scope_110 Boston eligible with cap 70
+- Noted a filter bug: matching on the substring "scope_29" also matched scope_290 and similar, so later queries use exact ids
+Context:
+tool=VS Code terminal
+model=Claude chat assistant for guidance
+files=dataset/case_scopes.sqlite, dataset/delivery_report.sqlite
+
+## 2026-12-12T20:11:00+05:30 peek.py written
+User Prompt:
+Write a small tool that prints everything the data says about one case.
+Agent Response Summary:
+Built peek.py, which prints the request row, the markets, the deliveries before the cutoff, the outcome reports and the secondary reports for one case id. Fixed a NameError when the case id was not found in the file, and switched the source to the sample requests so that case_01 resolves.
+Actions:
+- Created peek.py and ran it against case_01
+- Corrected the source file from marketing_requests.csv to sample_marketing_requests.csv after the case id was not found
+- Confirmed four deliveries, eight outcome rows and five secondary rows
+Context:
+tool=VS Code
+model=Claude chat assistant for guidance
+files=peek.py
+
+## 2026-12-12T20:20:00+05:30 The two cutoff traps identified
+User Prompt:
+Which secondary rows are traps?
+Agent Response Summary:
+Found two rows for the same Seattle text delivery. secondary-report_04 has no numerator but a settles_on date of 2026-06-08, so it is pending and cannot be judged. secondary-report_05 reports 0 of 28 but is dated 2026-06-08, after the cutoff of 2026-06-05, so it does not exist for this decision.
+Actions:
+- Read the secondary block printed by peek.py
+- Recorded the rule used from here on: a report after as_of is ignored, and a report with no count is pending, never zero
+Context:
+tool=VS Code terminal
+model=Claude chat assistant for guidance
+files=dataset/secondary_reports.sqlite
+
+## 2026-12-12T22:31:00+05:30 calc.py: the two numbers
+User Prompt:
+Compute cost per order and the uninstall rate for each delivery.
+Agent Response Summary:
+Built calc.py, which loads the request, the eligible markets, the deliveries on or before the cutoff, the outcome counts for the qualifying event, and the latest secondary report at or before the cutoff. It prints ad, spend, orders, cost per order and uninstall rate.
+Actions:
+- Created calc.py and ran it for case_01
+- Output: ad_13 Boston 72 spent 12 orders 6.00 per order 12 percent; ad_12 Boston 72 spent 8 orders 9.00 per order 4 percent; ad_13 Seattle 90 spent 15 orders 6.00 per order 3.3 percent; ad_12 Seattle 90 spent 9 orders 10.00 per order pending
+- Added encoding='utf-8' to file reads after a UnicodeDecodeError on Windows
+Context:
+tool=VS Code
+model=Claude chat assistant for guidance
+files=calc.py
+
+## 2026-12-12T22:41:00+05:30 calc.py: filtering and allocation
+User Prompt:
+Drop the ads that fail and fill the budget.
+Agent Response Summary:
+Extended calc.py to keep only ads whose secondary result is settled and inside the limit and that have orders, sort by cost per outcome, then fill each in turn up to the smallest of the money left, the market cap and any signed ad cap. Everything that does not fit is reported as unallocated.
+Actions:
+- Replaced calc.py with the allocation version and ran it
+- Output: ad_13 scope_29 110.00, ad_12 scope_110 55.00, unallocated 15.00
+- Matched the worked answer for case_01
+Context:
+tool=VS Code
+model=Claude chat assistant for guidance
+files=calc.py, dataset/ad_limits.sqlite
+
+## 2026-12-12T23:06:00+05:30 main.py: all 500 cases
+User Prompt:
+Turn this into one program that writes output.csv for every case, with the eight required columns.
+Agent Response Summary:
+Added main.py, a single standard library program with seven commented sections: settings, loading the evidence, the two numbers, the allocation, and the eight output columns. It reads the request file given on the command line, or the full marketing_requests.csv when no argument is given.
+Actions:
+- Created main.py and ran it on dataset/sample_marketing_requests.csv
+- Ran it with no arguments: wrote 500 plans to output.csv, 498 with a funded booking
+- Confirmed the program needs no packages, no API keys and no network access
+Context:
+tool=VS Code
+model=Claude chat assistant for guidance
+files=main.py, output.csv
+
+## 2026-12-12T23:14:00+05:30 Note on how the work was done
+User Prompt:
+Record how this was built.
+Agent Response Summary:
+Recorded that the code was written with an AI chat assistant in the loop. The assistant proposed code blocks and explained the reasoning; every file was created, run and checked locally in this repository, and the numbers were compared against the worked answers in sample_output.csv. No coding agent session file exists for this work, because no coding agent CLI was installed. The chat transcript is exported separately and included in agent-trace/whatsapp/.
+Actions:
+- Wrote this entry so the record states plainly what the assistant did and what was done by hand
+Context:
+tool=VS Code
+model=Claude chat assistant for guidance
+agent-trace/whatsapp/whatsapp-export.txt is a plain-text WhatsApp chat export (no media) of the coaching conversation with an AI assistant. No coding-agent CLI session exists for this build.

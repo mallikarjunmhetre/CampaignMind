@@ -1,0 +1,119 @@
+{
+ "case_id": "case_77",
+ "as_of": "2026-08-22",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_167",
+    "eligible": 1,
+    "cap": 120.0
+   },
+   {
+    "scope_id": "scope_168",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_158",
+   "scope": {
+    "scope_id": "scope_167"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_158",
+   "scope": {
+    "scope_id": "scope_167"
+   },
+   "spend_usd": 720.12,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.45,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 7.14,
+    "numerator": 48,
+    "denominator": 672,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_167"
+   },
+   "spend_usd": 720.12,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.23,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 7.14,
+    "numerator": 36,
+    "denominator": 504,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_77",
+   "detail": "$120 budget, cutoff 2026-08-22, failed guide delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_167",
+   "detail": "Northeast placement, spend cap $120"
+  },
+  {
+   "source_id": "delivery_585",
+   "detail": "ad_158 spent $720.12 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_1226",
+   "detail": "ad_158 produced 162 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_676",
+   "detail": "failed guide delivery rate for ad_158 was 48 of 672 reviewed"
+  },
+  {
+   "source_id": "ad_158",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_77",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_158 in Northeast at $120, the best confirmed cost per outcome at $4.45 (162 outcomes on $720.12 of spend)."
+}

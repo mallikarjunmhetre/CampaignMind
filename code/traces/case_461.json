@@ -1,0 +1,115 @@
+{
+ "case_id": "case_461",
+ "as_of": "2026-10-18",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_560",
+    "eligible": 1,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_561",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_560"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_560"
+   },
+   "spend_usd": 775.4,
+   "qualifying_outcomes": 210,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.69,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 10.0,
+    "numerator": 67,
+    "denominator": 670,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_560"
+   },
+   "spend_usd": 775.4,
+   "qualifying_outcomes": 160,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.85,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 8.0,
+    "numerator": 40,
+    "denominator": 500,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_461",
+   "detail": "$130 budget, cutoff 2026-10-18, seven day uninstall rate limit at 10%"
+  },
+  {
+   "source_id": "scope_560",
+   "detail": "Colorado placement, spend cap none stated"
+  },
+  {
+   "source_id": "delivery_1166",
+   "detail": "ad_97 spent $775.4 in Colorado"
+  },
+  {
+   "source_id": "outcome-report_2437",
+   "detail": "ad_97 produced 210 outcomes in Colorado"
+  },
+  {
+   "source_id": "secondary-report_1235",
+   "detail": "seven day uninstall rate for ad_97 was 67 of 670 reviewed"
+  },
+  {
+   "source_id": "ad_97",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_97 in Colorado at $130, the best confirmed cost per outcome at $3.69 (210 outcomes on $775.4 of spend)."
+}

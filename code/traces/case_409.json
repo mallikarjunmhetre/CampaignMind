@@ -1,0 +1,123 @@
+{
+ "case_id": "case_409",
+ "as_of": "2026-01-29",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1281",
+    "eligible": 1,
+    "cap": 120.0
+   },
+   {
+    "scope_id": "scope_1282",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_213",
+   "scope": {
+    "scope_id": "scope_1281"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_213",
+   "scope": {
+    "scope_id": "scope_1281"
+   },
+   "spend_usd": 689.43,
+   "qualifying_outcomes": 49,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 14.07,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 8.82,
+    "numerator": 42,
+    "denominator": 476,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_212",
+   "scope": {
+    "scope_id": "scope_1281"
+   },
+   "spend_usd": 689.43,
+   "qualifying_outcomes": 36,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 19.15,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 9.8,
+    "numerator": 35,
+    "denominator": 357,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_409",
+   "detail": "$120 budget, cutoff 2026-01-29, kit eligibility rejection rate limit at 12%"
+  },
+  {
+   "source_id": "scope_1281",
+   "detail": "New York City placement, spend cap $120"
+  },
+  {
+   "source_id": "delivery_2238",
+   "detail": "ad_213 spent $689.43 in New York City"
+  },
+  {
+   "source_id": "outcome-report_5260",
+   "detail": "ad_213 produced 49 outcomes in New York City"
+  },
+  {
+   "source_id": "secondary-report_2266",
+   "detail": "kit eligibility rejection rate for ad_213 was 42 of 476 reviewed"
+  },
+  {
+   "source_id": "ad-limit_897",
+   "detail": "signed cap of $120 for ad_213 in New York City"
+  },
+  {
+   "source_id": "ad_213",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_409",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_213 in New York City at $120, the best confirmed cost per outcome at $14.07 (49 outcomes on $689.43 of spend)."
+}

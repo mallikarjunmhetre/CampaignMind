@@ -1,0 +1,119 @@
+{
+ "case_id": "case_245",
+ "as_of": "2026-05-15",
+ "budget_usd": "150",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_449",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_450",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_449"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_449"
+   },
+   "spend_usd": 661.25,
+   "qualifying_outcomes": 90,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 45.0,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 7.63,
+    "numerator": 36,
+    "denominator": 472,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_449"
+   },
+   "spend_usd": 661.25,
+   "qualifying_outcomes": 110,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 9.6,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 7.25,
+    "numerator": 25,
+    "denominator": 345,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_245",
+   "detail": "$150 budget, cutoff 2026-05-15, eligible case return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_449",
+   "detail": "Mumbai placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_997",
+   "detail": "ad_33 spent $661.25 in Mumbai"
+  },
+  {
+   "source_id": "outcome-report_2052",
+   "detail": "ad_33 produced 90 outcomes in Mumbai"
+  },
+  {
+   "source_id": "secondary-report_1066",
+   "detail": "eligible case return rate for ad_33 was 36 of 472 reviewed"
+  },
+  {
+   "source_id": "ad-limit_743",
+   "detail": "signed cap of $150 for ad_33 in Mumbai"
+  },
+  {
+   "source_id": "ad_33",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_33 in Mumbai at $150: 90 outcomes are worth $45 net on $661.25 of spend."
+}

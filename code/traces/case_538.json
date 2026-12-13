@@ -1,0 +1,174 @@
+{
+ "case_id": "case_538",
+ "as_of": "2026-12-12",
+ "budget_usd": "135",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_998",
+    "eligible": 1,
+    "cap": 0.0
+   },
+   {
+    "scope_id": "scope_999",
+    "eligible": 1,
+    "cap": 135.0
+   },
+   {
+    "scope_id": "scope_1000",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 6,
+  "outcome_reports_seen": 6,
+  "secondary_reports_seen": 6,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_23",
+   "scope": {
+    "scope_id": "scope_999"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_23",
+   "scope": {
+    "scope_id": "scope_999"
+   },
+   "spend_usd": 533.84,
+   "qualifying_outcomes": 168,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.18,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "unit": "percent",
+    "value": 3.51,
+    "numerator": 16,
+    "denominator": 456,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_998"
+   },
+   "spend_usd": 533.84,
+   "qualifying_outcomes": 136,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.93,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "unit": "percent",
+    "value": 4.92,
+    "numerator": 27,
+    "denominator": 549,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_23",
+   "scope": {
+    "scope_id": "scope_998"
+   },
+   "spend_usd": 533.84,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.41,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "unit": "percent",
+    "value": 3.45,
+    "numerator": 8,
+    "denominator": 232,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_999"
+   },
+   "spend_usd": 533.84,
+   "qualifying_outcomes": 64,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 8.34,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "unit": "percent",
+    "value": 5.62,
+    "numerator": 40,
+    "denominator": 712,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_538",
+   "detail": "$135 budget, cutoff 2026-12-12, rejected eligible area claim rate limit at 8%"
+  },
+  {
+   "source_id": "scope_998",
+   "detail": "Greater London placement, spend cap $0"
+  },
+  {
+   "source_id": "scope_999",
+   "detail": "Greater London placement, spend cap $135"
+  },
+  {
+   "source_id": "delivery_1835",
+   "detail": "ad_23 spent $533.84 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_3857",
+   "detail": "ad_23 produced 168 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_1904",
+   "detail": "rejected eligible area claim rate for ad_23 was 16 of 456 reviewed"
+  },
+  {
+   "source_id": "ad_23",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_23 in Greater London at $135, the best confirmed cost per outcome at $3.18 (168 outcomes on $533.84 of spend)."
+}

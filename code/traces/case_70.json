@@ -1,0 +1,110 @@
+{
+ "case_id": "case_70",
+ "as_of": "2026-09-23",
+ "budget_usd": "125",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_351",
+    "eligible": 1,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_351"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_351"
+   },
+   "spend_usd": 79.45,
+   "qualifying_outcomes": 19,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.18,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 7.89,
+    "numerator": 3,
+    "denominator": 38,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_351"
+   },
+   "spend_usd": 79.45,
+   "qualifying_outcomes": 10,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.95,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 7.69,
+    "numerator": 3,
+    "denominator": 39,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_70",
+   "detail": "$125 budget, cutoff 2026-09-23, eligible air monarch iv return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_351",
+   "detail": "California placement, spend cap none stated"
+  },
+  {
+   "source_id": "delivery_846",
+   "detail": "ad_92 spent $79.45 in California"
+  },
+  {
+   "source_id": "outcome-report_1703",
+   "detail": "ad_92 produced 19 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_915",
+   "detail": "eligible air monarch iv return rate for ad_92 was 3 of 38 reviewed"
+  },
+  {
+   "source_id": "ad_92",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_92 in California at $125, the best confirmed cost per outcome at $4.18 (19 outcomes on $79.45 of spend)."
+}

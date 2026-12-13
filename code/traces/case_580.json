@@ -1,0 +1,119 @@
+{
+ "case_id": "case_580",
+ "as_of": "2026-07-05",
+ "budget_usd": "160",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_634",
+    "eligible": 1,
+    "cap": 160.0
+   },
+   {
+    "scope_id": "scope_635",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_634"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_82",
+   "scope": {
+    "scope_id": "scope_634"
+   },
+   "spend_usd": 1198.68,
+   "qualifying_outcomes": 144,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 8.32,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "unit": "percent",
+    "value": 8.0,
+    "numerator": 96,
+    "denominator": 1200,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_81",
+   "scope": {
+    "scope_id": "scope_634"
+   },
+   "spend_usd": 1198.68,
+   "qualifying_outcomes": 204,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.88,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "substitution_rate",
+    "unit": "percent",
+    "value": 11.0,
+    "numerator": 121,
+    "denominator": 1100,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": false
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_580",
+   "detail": "$160 budget, cutoff 2026-07-05, substitution rate limit at 10%"
+  },
+  {
+   "source_id": "scope_634",
+   "detail": "Atlanta placement, spend cap $160"
+  },
+  {
+   "source_id": "delivery_1282",
+   "detail": "ad_82 spent $1198.68 in Atlanta"
+  },
+  {
+   "source_id": "outcome-report_2695",
+   "detail": "ad_82 produced 144 outcomes in Atlanta"
+  },
+  {
+   "source_id": "secondary-report_1351",
+   "detail": "substitution rate for ad_82 was 96 of 1200 reviewed"
+  },
+  {
+   "source_id": "secondary-report_1350",
+   "detail": "ad_81 in Atlanta reached 11% against the 10% limit"
+  },
+  {
+   "source_id": "ad_82",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_82 in Atlanta at $160, the best confirmed cost per outcome at $8.32 (144 outcomes on $1198.68 of spend). ad_81 in Atlanta is out: 11% against the 10% limit."
+}

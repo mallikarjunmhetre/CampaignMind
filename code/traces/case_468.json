@@ -1,0 +1,123 @@
+{
+ "case_id": "case_468",
+ "as_of": "2026-06-18",
+ "budget_usd": "155",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_947",
+    "eligible": 1,
+    "cap": 155.0
+   },
+   {
+    "scope_id": "scope_948",
+    "eligible": 1,
+    "cap": 125.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_947"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_947"
+   },
+   "spend_usd": 804.1,
+   "qualifying_outcomes": 253,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 9821.9,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "unit": "percent",
+    "value": 4.76,
+    "numerator": 16,
+    "denominator": 336,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_124",
+   "scope": {
+    "scope_id": "scope_948"
+   },
+   "spend_usd": 804.1,
+   "qualifying_outcomes": 187,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 7049.9,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "unit": "percent",
+    "value": 4.35,
+    "numerator": 11,
+    "denominator": 253,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_468",
+   "detail": "$155 budget, cutoff 2026-06-18, coastal collection return rate limit at 8%"
+  },
+  {
+   "source_id": "scope_947",
+   "detail": "New York placement, spend cap $155"
+  },
+  {
+   "source_id": "scope_948",
+   "detail": "Massachusetts placement, spend cap $125"
+  },
+  {
+   "source_id": "delivery_1764",
+   "detail": "ad_123 spent $804.1 in New York"
+  },
+  {
+   "source_id": "outcome-report_3707",
+   "detail": "ad_123 produced 253 outcomes in New York"
+  },
+  {
+   "source_id": "secondary-report_1833",
+   "detail": "coastal collection return rate for ad_123 was 16 of 336 reviewed"
+  },
+  {
+   "source_id": "ad-limit_366",
+   "detail": "signed cap of $155 for ad_123 in New York"
+  },
+  {
+   "source_id": "ad_123",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_123 in New York at $155: 253 outcomes are worth $9821.9 net on $804.1 of spend."
+}

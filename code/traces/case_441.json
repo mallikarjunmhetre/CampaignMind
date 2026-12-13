@@ -1,0 +1,167 @@
+{
+ "case_id": "case_441",
+ "as_of": "2026-08-20",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_921",
+    "eligible": 1,
+    "cap": 60.0
+   },
+   {
+    "scope_id": "scope_922",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_921"
+   },
+   "allocation_usd": 60
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_922"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 25.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_921"
+   },
+   "spend_usd": 206.07,
+   "qualifying_outcomes": 57,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.62,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 5.84,
+    "numerator": 8,
+    "denominator": 137,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_47",
+   "scope": {
+    "scope_id": "scope_922"
+   },
+   "spend_usd": 218.94,
+   "qualifying_outcomes": 30,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.3,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 4.84,
+    "numerator": 6,
+    "denominator": 124,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_46",
+   "scope": {
+    "scope_id": "scope_921"
+   },
+   "spend_usd": 206.07,
+   "qualifying_outcomes": 39,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.28,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 6.06,
+    "numerator": 6,
+    "denominator": 99,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_441",
+   "detail": "$120 budget, cutoff 2026-08-20, failed guide delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_921",
+   "detail": "Northeast placement, spend cap $60"
+  },
+  {
+   "source_id": "scope_922",
+   "detail": "West Coast placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1723",
+   "detail": "ad_47 spent $206.07 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_3621",
+   "detail": "ad_47 produced 57 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1792",
+   "detail": "failed guide delivery rate for ad_47 was 8 of 137 reviewed"
+  },
+  {
+   "source_id": "ad-limit_345",
+   "detail": "signed cap of $60 for ad_47 in Northeast"
+  },
+  {
+   "source_id": "delivery_1724",
+   "detail": "ad_47 spent $218.94 in West Coast"
+  },
+  {
+   "source_id": "outcome-report_3623",
+   "detail": "ad_47 produced 30 outcomes in West Coast"
+  },
+  {
+   "source_id": "secondary-report_1793",
+   "detail": "failed guide delivery rate for ad_47 was 6 of 124 reviewed"
+  },
+  {
+   "source_id": "ad_47",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_47 in Northeast at $60, the best confirmed cost per outcome at $3.62 (57 outcomes on $206.07 of spend). Add ad_47 in West Coast at $35. The remaining $25 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

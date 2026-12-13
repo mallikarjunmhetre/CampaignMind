@@ -1,0 +1,158 @@
+{
+ "case_id": "case_519",
+ "as_of": "2026-02-21",
+ "budget_usd": "140",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_984",
+    "eligible": 1,
+    "cap": 140.0
+   },
+   {
+    "scope_id": "scope_985",
+    "eligible": 1,
+    "cap": 0.0
+   },
+   {
+    "scope_id": "scope_986",
+    "eligible": 1,
+    "cap": 140.0
+   },
+   {
+    "scope_id": "scope_987",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 4,
+  "secondary_reports_seen": 4,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_984"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_984"
+   },
+   "spend_usd": 376.56,
+   "qualifying_outcomes": 138,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 2.73,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 6.35,
+    "numerator": 12,
+    "denominator": 189,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_25",
+   "scope": {
+    "scope_id": "scope_986"
+   },
+   "spend_usd": 376.56,
+   "qualifying_outcomes": 108,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.49,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 5.77,
+    "numerator": 18,
+    "denominator": 312,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_985"
+   },
+   "spend_usd": 376.56,
+   "qualifying_outcomes": 90,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.18,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 5.56,
+    "numerator": 19,
+    "denominator": 342,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_519",
+   "detail": "$140 budget, cutoff 2026-02-21, failed guide delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_984",
+   "detail": "United States placement, spend cap $140"
+  },
+  {
+   "source_id": "scope_985",
+   "detail": "United States placement, spend cap $0"
+  },
+  {
+   "source_id": "scope_986",
+   "detail": "Canada placement, spend cap $140"
+  },
+  {
+   "source_id": "delivery_1814",
+   "detail": "ad_24 spent $376.56 in United States"
+  },
+  {
+   "source_id": "outcome-report_3811",
+   "detail": "ad_24 produced 138 outcomes in United States"
+  },
+  {
+   "source_id": "secondary-report_1883",
+   "detail": "failed guide delivery rate for ad_24 was 12 of 189 reviewed"
+  },
+  {
+   "source_id": "ad_24",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_24 in United States at $140, the best confirmed cost per outcome at $2.73 (138 outcomes on $376.56 of spend)."
+}

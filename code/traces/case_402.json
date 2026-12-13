@@ -1,0 +1,152 @@
+{
+ "case_id": "case_402",
+ "as_of": "2026-12-16",
+ "budget_usd": "145",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1425",
+    "eligible": 1,
+    "cap": 145.0
+   },
+   {
+    "scope_id": "scope_1426",
+    "eligible": 1,
+    "cap": 145.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_1425"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_1425"
+   },
+   "spend_usd": 1622.61,
+   "qualifying_outcomes": 231,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.02,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "unit": "percent",
+    "value": 5.33,
+    "numerator": 44,
+    "denominator": 825,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_70",
+   "scope": {
+    "scope_id": "scope_1425"
+   },
+   "spend_usd": 1622.61,
+   "qualifying_outcomes": 319,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.09,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "unit": "percent",
+    "value": 13.04,
+    "numerator": 165,
+    "denominator": 1265,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": false
+   }
+  },
+  {
+   "ad_variant_id": "ad_68",
+   "scope": {
+    "scope_id": "scope_1426"
+   },
+   "spend_usd": 1622.61,
+   "qualifying_outcomes": 154,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 10.54,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "unit": "percent",
+    "value": 4.88,
+    "numerator": 44,
+    "denominator": 902,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_402",
+   "detail": "$145 budget, cutoff 2026-12-16, stock related cancellation rate limit at 8%"
+  },
+  {
+   "source_id": "scope_1425",
+   "detail": "Greater London placement, spend cap $145"
+  },
+  {
+   "source_id": "scope_1426",
+   "detail": "West Midlands placement, spend cap $145"
+  },
+  {
+   "source_id": "delivery_2430",
+   "detail": "ad_67 spent $1622.61 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_5096",
+   "detail": "ad_67 produced 231 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_2441",
+   "detail": "stock related cancellation rate for ad_67 was 44 of 825 reviewed"
+  },
+  {
+   "source_id": "ad-limit_576",
+   "detail": "signed cap of $145 for ad_67 in Greater London"
+  },
+  {
+   "source_id": "secondary-report_2443",
+   "detail": "ad_70 in Greater London reached 13.04% against the 8% limit"
+  },
+  {
+   "source_id": "ad_67",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_67 in Greater London at $145, the best confirmed cost per outcome at $7.02 (231 outcomes on $1622.61 of spend). ad_70 in Greater London is out: 13.04% against the 8% limit."
+}

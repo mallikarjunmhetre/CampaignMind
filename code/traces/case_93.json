@@ -1,0 +1,123 @@
+{
+ "case_id": "case_93",
+ "as_of": "2026-11-06",
+ "budget_usd": "155",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1108",
+    "eligible": 1,
+    "cap": 155.0
+   },
+   {
+    "scope_id": "scope_1109",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_215",
+   "scope": {
+    "scope_id": "scope_1108"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_215",
+   "scope": {
+    "scope_id": "scope_1108"
+   },
+   "spend_usd": 703.52,
+   "qualifying_outcomes": 100,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.04,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "unit": "percent",
+    "value": 5.97,
+    "numerator": 32,
+    "denominator": 536,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_214",
+   "scope": {
+    "scope_id": "scope_1108"
+   },
+   "spend_usd": 703.52,
+   "qualifying_outcomes": 74,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.51,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_estimate_rate",
+    "unit": "percent",
+    "value": 4.76,
+    "numerator": 24,
+    "denominator": 504,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_93",
+   "detail": "$155 budget, cutoff 2026-11-06, invalid estimate rate limit at 8%"
+  },
+  {
+   "source_id": "scope_1108",
+   "detail": "California placement, spend cap $155"
+  },
+  {
+   "source_id": "delivery_1999",
+   "detail": "ad_215 spent $703.52 in California"
+  },
+  {
+   "source_id": "outcome-report_5263",
+   "detail": "ad_215 produced 100 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_2063",
+   "detail": "invalid estimate rate for ad_215 was 32 of 536 reviewed"
+  },
+  {
+   "source_id": "ad-limit_904",
+   "detail": "signed cap of $155 for ad_215 in California"
+  },
+  {
+   "source_id": "ad_215",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_93",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_215 in California at $155, the best confirmed cost per outcome at $7.04 (100 outcomes on $703.52 of spend)."
+}

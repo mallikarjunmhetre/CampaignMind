@@ -1,0 +1,171 @@
+{
+ "case_id": "case_446",
+ "as_of": "2026-07-22",
+ "budget_usd": "176",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_323",
+    "eligible": 1,
+    "cap": 86.0
+   },
+   {
+    "scope_id": "scope_324",
+    "eligible": 1,
+    "cap": 71.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_102",
+   "scope": {
+    "scope_id": "scope_323"
+   },
+   "allocation_usd": 51
+  },
+  {
+   "ad_variant_id": "ad_101",
+   "scope": {
+    "scope_id": "scope_324"
+   },
+   "allocation_usd": 71
+  }
+ ],
+ "unallocated_budget_usd": 54.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_102",
+   "scope": {
+    "scope_id": "scope_323"
+   },
+   "spend_usd": 106.0,
+   "qualifying_outcomes": 21,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.05,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "unit": "percent",
+    "value": 4.17,
+    "numerator": 2,
+    "denominator": 48,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_101",
+   "scope": {
+    "scope_id": "scope_324"
+   },
+   "spend_usd": 106.0,
+   "qualifying_outcomes": 15,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.07,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "unit": "percent",
+    "value": 6.67,
+    "numerator": 3,
+    "denominator": 45,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_101",
+   "scope": {
+    "scope_id": "scope_323"
+   },
+   "spend_usd": 106.0,
+   "qualifying_outcomes": 28,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.79,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "unit": "percent",
+    "value": 10.71,
+    "numerator": 6,
+    "denominator": 56,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": false
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_446",
+   "detail": "$176 budget, cutoff 2026-07-22, paid pickup cancellation rate limit at 8%"
+  },
+  {
+   "source_id": "scope_323",
+   "detail": "Los Angeles placement, spend cap $86"
+  },
+  {
+   "source_id": "scope_324",
+   "detail": "Orange County placement, spend cap $71"
+  },
+  {
+   "source_id": "delivery_804",
+   "detail": "ad_102 spent $106 in Los Angeles"
+  },
+  {
+   "source_id": "outcome-report_1607",
+   "detail": "ad_102 produced 21 outcomes in Los Angeles"
+  },
+  {
+   "source_id": "secondary-report_873",
+   "detail": "paid pickup cancellation rate for ad_102 was 2 of 48 reviewed"
+  },
+  {
+   "source_id": "ad-limit_64",
+   "detail": "signed cap of $51 for ad_102 in Los Angeles"
+  },
+  {
+   "source_id": "delivery_805",
+   "detail": "ad_101 spent $106 in Orange County"
+  },
+  {
+   "source_id": "outcome-report_1609",
+   "detail": "ad_101 produced 15 outcomes in Orange County"
+  },
+  {
+   "source_id": "secondary-report_874",
+   "detail": "paid pickup cancellation rate for ad_101 was 3 of 45 reviewed"
+  },
+  {
+   "source_id": "secondary-report_875",
+   "detail": "ad_101 in Los Angeles reached 10.71% against the 8% limit"
+  },
+  {
+   "source_id": "ad_102",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_102 in Los Angeles at $51, the best confirmed cost per outcome at $5.05 (21 outcomes on $106 of spend). Add ad_101 in Orange County at $71. ad_101 in Los Angeles is out: 10.71% against the 8% limit. The remaining $54 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

@@ -1,0 +1,120 @@
+{
+ "case_id": "case_448",
+ "as_of": "2026-10-18",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1291",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_1292",
+    "eligible": 1,
+    "cap": 130.0
+   },
+   {
+    "scope_id": "scope_1293",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_1292"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_1292"
+   },
+   "spend_usd": 822.9,
+   "qualifying_outcomes": 140,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.88,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 8.51,
+    "numerator": 40,
+    "denominator": 470,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_1292"
+   },
+   "spend_usd": 822.9,
+   "qualifying_outcomes": 100,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 8.23,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 7.84,
+    "numerator": 28,
+    "denominator": 357,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_448",
+   "detail": "$130 budget, cutoff 2026-10-18, seven day uninstall rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1292",
+   "detail": "Colorado placement, spend cap $130"
+  },
+  {
+   "source_id": "delivery_2252",
+   "detail": "ad_97 spent $822.9 in Colorado"
+  },
+  {
+   "source_id": "outcome-report_4733",
+   "detail": "ad_97 produced 140 outcomes in Colorado"
+  },
+  {
+   "source_id": "secondary-report_2278",
+   "detail": "seven day uninstall rate for ad_97 was 40 of 470 reviewed"
+  },
+  {
+   "source_id": "ad_97",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_97 in Colorado at $130, the best confirmed cost per outcome at $5.88 (140 outcomes on $822.9 of spend)."
+}

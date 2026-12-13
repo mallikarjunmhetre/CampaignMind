@@ -1,0 +1,167 @@
+{
+ "case_id": "case_505",
+ "as_of": "2026-07-15",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_975",
+    "eligible": 1,
+    "cap": 75.0
+   },
+   {
+    "scope_id": "scope_976",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_117",
+   "scope": {
+    "scope_id": "scope_975"
+   },
+   "allocation_usd": 75
+  },
+  {
+   "ad_variant_id": "ad_118",
+   "scope": {
+    "scope_id": "scope_976"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 40.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_117",
+   "scope": {
+    "scope_id": "scope_975"
+   },
+   "spend_usd": 587.07,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.62,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_soundgear_clips_return_rate",
+    "unit": "percent",
+    "value": 7.59,
+    "numerator": 33,
+    "denominator": 435,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_118",
+   "scope": {
+    "scope_id": "scope_976"
+   },
+   "spend_usd": 623.7,
+   "qualifying_outcomes": 81,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.7,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_soundgear_clips_return_rate",
+    "unit": "percent",
+    "value": 7.28,
+    "numerator": 44,
+    "denominator": 604,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_118",
+   "scope": {
+    "scope_id": "scope_975"
+   },
+   "spend_usd": 587.07,
+   "qualifying_outcomes": 108,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.44,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_soundgear_clips_return_rate",
+    "unit": "percent",
+    "value": 6.67,
+    "numerator": 17,
+    "denominator": 255,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_505",
+   "detail": "$150 budget, cutoff 2026-07-15, eligible soundgear clips return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_975",
+   "detail": "California placement, spend cap $75"
+  },
+  {
+   "source_id": "scope_976",
+   "detail": "Florida placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1801",
+   "detail": "ad_117 spent $587.07 in California"
+  },
+  {
+   "source_id": "outcome-report_3783",
+   "detail": "ad_117 produced 162 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_1870",
+   "detail": "eligible soundgear clips return rate for ad_117 was 33 of 435 reviewed"
+  },
+  {
+   "source_id": "ad-limit_397",
+   "detail": "signed cap of $75 for ad_117 in California"
+  },
+  {
+   "source_id": "delivery_1802",
+   "detail": "ad_118 spent $623.7 in Florida"
+  },
+  {
+   "source_id": "outcome-report_3785",
+   "detail": "ad_118 produced 81 outcomes in Florida"
+  },
+  {
+   "source_id": "secondary-report_1871",
+   "detail": "eligible soundgear clips return rate for ad_118 was 44 of 604 reviewed"
+  },
+  {
+   "source_id": "ad_117",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_117 in California at $75, the best confirmed cost per outcome at $3.62 (162 outcomes on $587.07 of spend). Add ad_118 in Florida at $35. The remaining $40 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

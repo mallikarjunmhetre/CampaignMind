@@ -1,0 +1,119 @@
+{
+ "case_id": "case_59",
+ "as_of": "2026-07-24",
+ "budget_usd": "135",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_340",
+    "eligible": 1,
+    "cap": 135.0
+   },
+   {
+    "scope_id": "scope_341",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_101",
+   "scope": {
+    "scope_id": "scope_340"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_101",
+   "scope": {
+    "scope_id": "scope_340"
+   },
+   "spend_usd": 1024.2,
+   "qualifying_outcomes": 160,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 46.65,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "unit": "percent",
+    "value": 6.19,
+    "numerator": 60,
+    "denominator": 970,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_102",
+   "scope": {
+    "scope_id": "scope_340"
+   },
+   "spend_usd": 1024.2,
+   "qualifying_outcomes": 220,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 26.0,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "paid_pickup_cancellation_rate",
+    "unit": "percent",
+    "value": 5.88,
+    "numerator": 47,
+    "denominator": 799,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_59",
+   "detail": "$135 budget, cutoff 2026-07-24, paid pickup cancellation rate limit at 8%"
+  },
+  {
+   "source_id": "scope_340",
+   "detail": "Los Angeles placement, spend cap $135"
+  },
+  {
+   "source_id": "delivery_832",
+   "detail": "ad_101 spent $1024.2 in Los Angeles"
+  },
+  {
+   "source_id": "outcome-report_1668",
+   "detail": "ad_101 produced 160 outcomes in Los Angeles"
+  },
+  {
+   "source_id": "secondary-report_901",
+   "detail": "paid pickup cancellation rate for ad_101 was 60 of 970 reviewed"
+  },
+  {
+   "source_id": "ad-limit_737",
+   "detail": "signed cap of $135 for ad_101 in Los Angeles"
+  },
+  {
+   "source_id": "ad_101",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_101 in Los Angeles at $135: 160 outcomes are worth $46.65 net on $1024.2 of spend."
+}

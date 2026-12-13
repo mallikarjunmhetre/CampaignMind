@@ -1,0 +1,120 @@
+{
+ "case_id": "case_73",
+ "as_of": "2026-10-10",
+ "budget_usd": "125",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1099",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_1100",
+    "eligible": 1,
+    "cap": 125.0
+   },
+   {
+    "scope_id": "scope_1101",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope": {
+    "scope_id": "scope_1100"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_135",
+   "scope": {
+    "scope_id": "scope_1100"
+   },
+   "spend_usd": 373.04,
+   "qualifying_outcomes": 76,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.91,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "unit": "percent",
+    "value": 10.0,
+    "numerator": 16,
+    "denominator": 160,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_136",
+   "scope": {
+    "scope_id": "scope_1100"
+   },
+   "spend_usd": 373.04,
+   "qualifying_outcomes": 60,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.22,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_exercise_test_failure_rate",
+    "unit": "percent",
+    "value": 9.8,
+    "numerator": 20,
+    "denominator": 204,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_73",
+   "detail": "$125 budget, cutoff 2026-10-10, first exercise test failure rate limit at 12%"
+  },
+  {
+   "source_id": "scope_1100",
+   "detail": "Northeast placement, spend cap $125"
+  },
+  {
+   "source_id": "delivery_1985",
+   "detail": "ad_135 spent $373.04 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_4172",
+   "detail": "ad_135 produced 76 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_2050",
+   "detail": "first exercise test failure rate for ad_135 was 16 of 160 reviewed"
+  },
+  {
+   "source_id": "ad_135",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_135 in Northeast at $125, the best confirmed cost per outcome at $4.91 (76 outcomes on $373.04 of spend)."
+}

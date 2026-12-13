@@ -1,0 +1,123 @@
+{
+ "case_id": "case_383",
+ "as_of": "2026-11-17",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1417",
+    "eligible": 1,
+    "cap": 120.0
+   },
+   {
+    "scope_id": "scope_1418",
+    "eligible": 1,
+    "cap": 120.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope": {
+    "scope_id": "scope_1417"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_85",
+   "scope": {
+    "scope_id": "scope_1417"
+   },
+   "spend_usd": 456.88,
+   "qualifying_outcomes": 216,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 2.12,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "unit": "percent",
+    "value": 7.97,
+    "numerator": 80,
+    "denominator": 1004,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_86",
+   "scope": {
+    "scope_id": "scope_1418"
+   },
+   "spend_usd": 456.88,
+   "qualifying_outcomes": 168,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 2.72,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_order_delivery_failure_rate",
+    "unit": "percent",
+    "value": 7.79,
+    "numerator": 48,
+    "denominator": 616,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_383",
+   "detail": "$120 budget, cutoff 2026-11-17, first order delivery failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1417",
+   "detail": "Hyderabad placement, spend cap $120"
+  },
+  {
+   "source_id": "scope_1418",
+   "detail": "Pune placement, spend cap $120"
+  },
+  {
+   "source_id": "delivery_2422",
+   "detail": "ad_85 spent $456.88 in Hyderabad"
+  },
+  {
+   "source_id": "outcome-report_5080",
+   "detail": "ad_85 produced 216 outcomes in Hyderabad"
+  },
+  {
+   "source_id": "secondary-report_2433",
+   "detail": "first order delivery failure rate for ad_85 was 80 of 1004 reviewed"
+  },
+  {
+   "source_id": "ad-limit_560",
+   "detail": "signed cap of $120 for ad_85 in Hyderabad"
+  },
+  {
+   "source_id": "ad_85",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_85 in Hyderabad at $120, the best confirmed cost per outcome at $2.12 (216 outcomes on $456.88 of spend)."
+}

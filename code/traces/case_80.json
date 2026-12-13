@@ -1,0 +1,119 @@
+{
+ "case_id": "case_80",
+ "as_of": "2026-10-24",
+ "budget_usd": "140",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_221",
+    "eligible": 1,
+    "cap": 140.0
+   },
+   {
+    "scope_id": "scope_222",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_178",
+   "scope": {
+    "scope_id": "scope_221"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_178",
+   "scope": {
+    "scope_id": "scope_221"
+   },
+   "spend_usd": 369.9,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.4,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "live_mode_misrouting_rate",
+    "unit": "percent",
+    "value": 0.95,
+    "numerator": 3,
+    "denominator": 315,
+    "status": "confirmed",
+    "limit": 2.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_107",
+   "scope": {
+    "scope_id": "scope_221"
+   },
+   "spend_usd": 369.9,
+   "qualifying_outcomes": 42,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 8.81,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "live_mode_misrouting_rate",
+    "unit": "percent",
+    "value": 0.99,
+    "numerator": 3,
+    "denominator": 303,
+    "status": "confirmed",
+    "limit": 2.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_80",
+   "detail": "$140 budget, cutoff 2026-10-24, live mode misrouting rate limit at 2%"
+  },
+  {
+   "source_id": "scope_221",
+   "detail": "US Eastern placement, spend cap $140"
+  },
+  {
+   "source_id": "delivery_667",
+   "detail": "ad_178 spent $369.9 in US Eastern"
+  },
+  {
+   "source_id": "outcome-report_1390",
+   "detail": "ad_178 produced 84 outcomes in US Eastern"
+  },
+  {
+   "source_id": "secondary-report_762",
+   "detail": "live mode misrouting rate for ad_178 was 3 of 315 reviewed"
+  },
+  {
+   "source_id": "ad_178",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_80",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_178 in US Eastern at $140, the best confirmed cost per outcome at $4.4 (84 outcomes on $369.9 of spend)."
+}

@@ -1,0 +1,115 @@
+{
+ "case_id": "case_494",
+ "as_of": "2026-12-20",
+ "budget_usd": "125",
+ "objective": "max_confirmed_outcomes",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1318",
+    "eligible": 1,
+    "cap": 125.0
+   },
+   {
+    "scope_id": "scope_1319",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_09",
+   "scope": {
+    "scope_id": "scope_1318"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_09",
+   "scope": {
+    "scope_id": "scope_1318"
+   },
+   "spend_usd": 1195.36,
+   "qualifying_outcomes": 320,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 320,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_fulfillment_rate",
+    "unit": "percent",
+    "value": 2.7,
+    "numerator": 16,
+    "denominator": 592,
+    "status": "confirmed",
+    "limit": 6.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_11",
+   "scope": {
+    "scope_id": "scope_1318"
+   },
+   "spend_usd": 1195.36,
+   "qualifying_outcomes": 256,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 256,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_fulfillment_rate",
+    "unit": "percent",
+    "value": 4.0,
+    "numerator": 32,
+    "denominator": 800,
+    "status": "confirmed",
+    "limit": 6.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_494",
+   "detail": "$125 budget, cutoff 2026-12-20, late gift fulfillment rate limit at 6%"
+  },
+  {
+   "source_id": "scope_1318",
+   "detail": "Twin Cities placement, spend cap $125"
+  },
+  {
+   "source_id": "delivery_2287",
+   "detail": "ad_09 spent $1195.36 in Twin Cities"
+  },
+  {
+   "source_id": "outcome-report_4803",
+   "detail": "ad_09 produced 320 outcomes in Twin Cities"
+  },
+  {
+   "source_id": "secondary-report_2308",
+   "detail": "late gift fulfillment rate for ad_09 was 16 of 592 reviewed"
+  },
+  {
+   "source_id": "ad_09",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_09 in Twin Cities at $125: it has the most confirmed outcomes (320) among the ads that clear the limit."
+}

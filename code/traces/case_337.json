@@ -1,0 +1,119 @@
+{
+ "case_id": "case_337",
+ "as_of": "2026-02-21",
+ "budget_usd": "140",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_144",
+    "eligible": 1,
+    "cap": 140.0
+   },
+   {
+    "scope_id": "scope_145",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_149",
+   "scope": {
+    "scope_id": "scope_144"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_149",
+   "scope": {
+    "scope_id": "scope_144"
+   },
+   "spend_usd": 525.42,
+   "qualifying_outcomes": 156,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.37,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 7.26,
+    "numerator": 45,
+    "denominator": 620,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_24",
+   "scope": {
+    "scope_id": "scope_144"
+   },
+   "spend_usd": 525.42,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.3,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "failed_guide_delivery_rate",
+    "unit": "percent",
+    "value": 7.45,
+    "numerator": 35,
+    "denominator": 470,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_337",
+   "detail": "$140 budget, cutoff 2026-02-21, failed guide delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_144",
+   "detail": "United States placement, spend cap $140"
+  },
+  {
+   "source_id": "delivery_550",
+   "detail": "ad_149 spent $525.42 in United States"
+  },
+  {
+   "source_id": "outcome-report_1156",
+   "detail": "ad_149 produced 156 outcomes in United States"
+  },
+  {
+   "source_id": "secondary-report_640",
+   "detail": "failed guide delivery rate for ad_149 was 45 of 620 reviewed"
+  },
+  {
+   "source_id": "ad_149",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_337",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_149 in United States at $140, the best confirmed cost per outcome at $3.37 (156 outcomes on $525.42 of spend)."
+}

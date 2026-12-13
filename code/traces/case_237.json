@@ -1,0 +1,119 @@
+{
+ "case_id": "case_237",
+ "as_of": "2026-12-11",
+ "budget_usd": "135",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1181",
+    "eligible": 1,
+    "cap": 135.0
+   },
+   {
+    "scope_id": "scope_1182",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 7
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_1181"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_1181"
+   },
+   "spend_usd": 554.64,
+   "qualifying_outcomes": 108,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.14,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "unit": "percent",
+    "value": 5.0,
+    "numerator": 18,
+    "denominator": 360,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_23",
+   "scope": {
+    "scope_id": "scope_1181"
+   },
+   "spend_usd": 554.64,
+   "qualifying_outcomes": 108,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.14,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "rejected_eligible_area_claim_rate",
+    "unit": "percent",
+    "value": 4.55,
+    "numerator": 12,
+    "denominator": 264,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_237",
+   "detail": "$135 budget, cutoff 2026-12-11, rejected eligible area claim rate limit at 8%"
+  },
+  {
+   "source_id": "scope_1181",
+   "detail": "Greater London placement, spend cap $135"
+  },
+  {
+   "source_id": "delivery_2100",
+   "detail": "ad_21 spent $554.64 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_4412",
+   "detail": "ad_21 produced 108 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_2149",
+   "detail": "rejected eligible area claim rate for ad_21 was 18 of 360 reviewed"
+  },
+  {
+   "source_id": "ad-limit_677",
+   "detail": "signed cap of $135 for ad_21 in Greater London"
+  },
+  {
+   "source_id": "video-segment_454",
+   "detail": "creative detail behind the video opening recommendation"
+  }
+ ],
+ "rationale": "Fund ad_21 in Greater London at $135, the best confirmed cost per outcome at $5.14 (108 outcomes on $554.64 of spend)."
+}

@@ -1,0 +1,171 @@
+{
+ "case_id": "case_374",
+ "as_of": "2026-05-13",
+ "budget_usd": "207",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_305",
+    "eligible": 1,
+    "cap": 106.0
+   },
+   {
+    "scope_id": "scope_306",
+    "eligible": 1,
+    "cap": 82.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_305"
+   },
+   "allocation_usd": 88
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_306"
+   },
+   "allocation_usd": 82
+  }
+ ],
+ "unallocated_budget_usd": 37.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_305"
+   },
+   "spend_usd": 100.0,
+   "qualifying_outcomes": 20,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.0,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 6.38,
+    "numerator": 3,
+    "denominator": 47,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_306"
+   },
+   "spend_usd": 100.0,
+   "qualifying_outcomes": 14,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.14,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 6.82,
+    "numerator": 3,
+    "denominator": 44,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_305"
+   },
+   "spend_usd": 100.0,
+   "qualifying_outcomes": 27,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.7,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 12.73,
+    "numerator": 7,
+    "denominator": 55,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": false
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_374",
+   "detail": "$207 budget, cutoff 2026-05-13, eligible case return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_305",
+   "detail": "Mumbai placement, spend cap $106"
+  },
+  {
+   "source_id": "scope_306",
+   "detail": "Delhi NCR placement, spend cap $82"
+  },
+  {
+   "source_id": "delivery_777",
+   "detail": "ad_33 spent $100 in Mumbai"
+  },
+  {
+   "source_id": "outcome-report_1553",
+   "detail": "ad_33 produced 20 outcomes in Mumbai"
+  },
+  {
+   "source_id": "secondary-report_846",
+   "detail": "eligible case return rate for ad_33 was 3 of 47 reviewed"
+  },
+  {
+   "source_id": "ad-limit_37",
+   "detail": "signed cap of $88 for ad_33 in Mumbai"
+  },
+  {
+   "source_id": "delivery_778",
+   "detail": "ad_34 spent $100 in Delhi NCR"
+  },
+  {
+   "source_id": "outcome-report_1555",
+   "detail": "ad_34 produced 14 outcomes in Delhi NCR"
+  },
+  {
+   "source_id": "secondary-report_847",
+   "detail": "eligible case return rate for ad_34 was 3 of 44 reviewed"
+  },
+  {
+   "source_id": "secondary-report_848",
+   "detail": "ad_34 in Mumbai reached 12.73% against the 10% limit"
+  },
+  {
+   "source_id": "ad_33",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_33 in Mumbai at $88, the best confirmed cost per outcome at $5 (20 outcomes on $100 of spend). Add ad_34 in Delhi NCR at $82. ad_34 in Mumbai is out: 12.73% against the 10% limit. The remaining $37 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

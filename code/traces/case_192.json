@@ -1,0 +1,123 @@
+{
+ "case_id": "case_192",
+ "as_of": "2026-07-16",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1161",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_1162",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 2,
+  "video_segments_seen": 6
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_201",
+   "scope": {
+    "scope_id": "scope_1161"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_201",
+   "scope": {
+    "scope_id": "scope_1161"
+   },
+   "spend_usd": 685.71,
+   "qualifying_outcomes": 69,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.94,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_soundgear_clips_return_rate",
+    "unit": "percent",
+    "value": 6.35,
+    "numerator": 20,
+    "denominator": 315,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_200",
+   "scope": {
+    "scope_id": "scope_1161"
+   },
+   "spend_usd": 685.71,
+   "qualifying_outcomes": 51,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 13.45,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_soundgear_clips_return_rate",
+    "unit": "percent",
+    "value": 6.67,
+    "numerator": 20,
+    "denominator": 300,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_192",
+   "detail": "$150 budget, cutoff 2026-07-16, eligible soundgear clips return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1161",
+   "detail": "California placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_2073",
+   "detail": "ad_201 spent $685.71 in California"
+  },
+  {
+   "source_id": "outcome-report_5237",
+   "detail": "ad_201 produced 69 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_2126",
+   "detail": "eligible soundgear clips return rate for ad_201 was 20 of 315 reviewed"
+  },
+  {
+   "source_id": "ad-limit_826",
+   "detail": "signed cap of $150 for ad_201 in California"
+  },
+  {
+   "source_id": "video-segment_563",
+   "detail": "creative detail behind the video opening recommendation"
+  },
+  {
+   "source_id": "ab-test_192",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_201 in California at $150, the best confirmed cost per outcome at $9.94 (69 outcomes on $685.71 of spend)."
+}

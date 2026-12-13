@@ -1,0 +1,123 @@
+{
+ "case_id": "case_574",
+ "as_of": "2026-05-14",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1027",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_1028",
+    "eligible": 1,
+    "cap": 150.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1027"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1027"
+   },
+   "spend_usd": 618.48,
+   "qualifying_outcomes": 136,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.55,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 5.71,
+    "numerator": 16,
+    "denominator": 280,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_1028"
+   },
+   "spend_usd": 618.48,
+   "qualifying_outcomes": 88,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.03,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 7.14,
+    "numerator": 40,
+    "denominator": 560,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_574",
+   "detail": "$150 budget, cutoff 2026-05-14, eligible case return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1027",
+   "detail": "Mumbai placement, spend cap $150"
+  },
+  {
+   "source_id": "scope_1028",
+   "detail": "Delhi NCR placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_1875",
+   "detail": "ad_33 spent $618.48 in Mumbai"
+  },
+  {
+   "source_id": "outcome-report_3942",
+   "detail": "ad_33 produced 136 outcomes in Mumbai"
+  },
+  {
+   "source_id": "secondary-report_1944",
+   "detail": "eligible case return rate for ad_33 was 16 of 280 reviewed"
+  },
+  {
+   "source_id": "ad-limit_448",
+   "detail": "signed cap of $150 for ad_33 in Mumbai"
+  },
+  {
+   "source_id": "ad_33",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_33 in Mumbai at $150, the best confirmed cost per outcome at $4.55 (136 outcomes on $618.48 of spend)."
+}

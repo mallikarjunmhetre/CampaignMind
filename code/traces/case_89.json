@@ -1,0 +1,123 @@
+{
+ "case_id": "case_89",
+ "as_of": "2026-05-16",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_154",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_155",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_154"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_154"
+   },
+   "spend_usd": 686.16,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 8.17,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 8.74,
+    "numerator": 54,
+    "denominator": 618,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_153",
+   "scope": {
+    "scope_id": "scope_154"
+   },
+   "spend_usd": 686.16,
+   "qualifying_outcomes": 138,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.97,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": null,
+    "numerator": null,
+    "denominator": null,
+    "status": "pending",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": null
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_89",
+   "detail": "$150 budget, cutoff 2026-05-16, eligible case return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_154",
+   "detail": "Mumbai placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_564",
+   "detail": "ad_33 spent $686.16 in Mumbai"
+  },
+  {
+   "source_id": "outcome-report_1184",
+   "detail": "ad_33 produced 84 outcomes in Mumbai"
+  },
+  {
+   "source_id": "secondary-report_654",
+   "detail": "eligible case return rate for ad_33 was 54 of 618 reviewed"
+  },
+  {
+   "source_id": "secondary-report_655",
+   "detail": "ad_153 in Mumbai has no reviewed count yet"
+  },
+  {
+   "source_id": "ad_33",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_89",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_33 in Mumbai at $150, the best confirmed cost per outcome at $8.17 (84 outcomes on $686.16 of spend). ad_153 in Mumbai has no reviewed count yet, so it cannot be booked today."
+}

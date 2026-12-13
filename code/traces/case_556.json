@@ -1,0 +1,167 @@
+{
+ "case_id": "case_556",
+ "as_of": "2026-03-12",
+ "budget_usd": "145",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1015",
+    "eligible": 1,
+    "cap": 72.0
+   },
+   {
+    "scope_id": "scope_1016",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_1015"
+   },
+   "allocation_usd": 72
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1016"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 38.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_28",
+   "scope": {
+    "scope_id": "scope_1015"
+   },
+   "spend_usd": 369.32,
+   "qualifying_outcomes": 88,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.2,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "unit": "percent",
+    "value": 8.06,
+    "numerator": 20,
+    "denominator": 248,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1016"
+   },
+   "spend_usd": 392.44,
+   "qualifying_outcomes": 52,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.55,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "unit": "percent",
+    "value": 5.88,
+    "numerator": 9,
+    "denominator": 153,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_29",
+   "scope": {
+    "scope_id": "scope_1015"
+   },
+   "spend_usd": 369.32,
+   "qualifying_outcomes": 64,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.77,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "number_transfer_failure_rate",
+    "unit": "percent",
+    "value": 8.51,
+    "numerator": 12,
+    "denominator": 141,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_556",
+   "detail": "$145 budget, cutoff 2026-03-12, number transfer failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1015",
+   "detail": "Dallas\u2013Fort Worth placement, spend cap $72"
+  },
+  {
+   "source_id": "scope_1016",
+   "detail": "Houston placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1861",
+   "detail": "ad_28 spent $369.32 in Dallas\u2013Fort Worth"
+  },
+  {
+   "source_id": "outcome-report_3912",
+   "detail": "ad_28 produced 88 outcomes in Dallas\u2013Fort Worth"
+  },
+  {
+   "source_id": "secondary-report_1930",
+   "detail": "number transfer failure rate for ad_28 was 20 of 248 reviewed"
+  },
+  {
+   "source_id": "ad-limit_426",
+   "detail": "signed cap of $72 for ad_28 in Dallas\u2013Fort Worth"
+  },
+  {
+   "source_id": "delivery_1863",
+   "detail": "ad_29 spent $392.44 in Houston"
+  },
+  {
+   "source_id": "outcome-report_3916",
+   "detail": "ad_29 produced 52 outcomes in Houston"
+  },
+  {
+   "source_id": "secondary-report_1932",
+   "detail": "number transfer failure rate for ad_29 was 9 of 153 reviewed"
+  },
+  {
+   "source_id": "ad_28",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_28 in Dallas\u2013Fort Worth at $72, the best confirmed cost per outcome at $4.2 (88 outcomes on $369.32 of spend). Add ad_29 in Houston at $35. The remaining $38 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

@@ -1,0 +1,167 @@
+{
+ "case_id": "case_537",
+ "as_of": "2026-01-14",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_996",
+    "eligible": 1,
+    "cap": 65.0
+   },
+   {
+    "scope_id": "scope_997",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_996"
+   },
+   "allocation_usd": 65
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_997"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 30.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_996"
+   },
+   "spend_usd": 480.15,
+   "qualifying_outcomes": 65,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.39,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "unit": "percent",
+    "value": 15.56,
+    "numerator": 21,
+    "denominator": 135,
+    "status": "confirmed",
+    "limit": 20.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_55",
+   "scope": {
+    "scope_id": "scope_997"
+   },
+   "spend_usd": 510.15,
+   "qualifying_outcomes": 20,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 25.51,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "unit": "percent",
+    "value": 17.71,
+    "numerator": 51,
+    "denominator": 288,
+    "status": "confirmed",
+    "limit": 20.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_54",
+   "scope": {
+    "scope_id": "scope_996"
+   },
+   "spend_usd": 480.15,
+   "qualifying_outcomes": 35,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 13.72,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "qualified_demo_no_show_rate",
+    "unit": "percent",
+    "value": 17.97,
+    "numerator": 46,
+    "denominator": 256,
+    "status": "confirmed",
+    "limit": 20.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_537",
+   "detail": "$130 budget, cutoff 2026-01-14, qualified demo no show rate limit at 20%"
+  },
+  {
+   "source_id": "scope_996",
+   "detail": "Northeast placement, spend cap $65"
+  },
+  {
+   "source_id": "scope_997",
+   "detail": "West Coast placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1830",
+   "detail": "ad_55 spent $480.15 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_3846",
+   "detail": "ad_55 produced 65 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1899",
+   "detail": "qualified demo no show rate for ad_55 was 21 of 135 reviewed"
+  },
+  {
+   "source_id": "ad-limit_415",
+   "detail": "signed cap of $65 for ad_55 in Northeast"
+  },
+  {
+   "source_id": "delivery_1831",
+   "detail": "ad_55 spent $510.15 in West Coast"
+  },
+  {
+   "source_id": "outcome-report_3848",
+   "detail": "ad_55 produced 20 outcomes in West Coast"
+  },
+  {
+   "source_id": "secondary-report_1900",
+   "detail": "qualified demo no show rate for ad_55 was 51 of 288 reviewed"
+  },
+  {
+   "source_id": "ad_55",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_55 in Northeast at $65, the best confirmed cost per outcome at $7.39 (65 outcomes on $480.15 of spend). Add ad_55 in West Coast at $35. The remaining $30 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

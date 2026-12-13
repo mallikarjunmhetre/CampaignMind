@@ -1,0 +1,142 @@
+{
+ "case_id": "case_54",
+ "as_of": "2026-03-26",
+ "budget_usd": "160",
+ "objective": "max_confirmed_outcomes",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_336",
+    "eligible": 1,
+    "cap": 160.0
+   },
+   {
+    "scope_id": "scope_337",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_42",
+   "scope": {
+    "scope_id": "scope_336"
+   },
+   "allocation_usd": 71
+  },
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_336"
+   },
+   "allocation_usd": 89
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_42",
+   "scope": {
+    "scope_id": "scope_336"
+   },
+   "spend_usd": 1453.08,
+   "qualifying_outcomes": 156,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 156,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "unit": "percent",
+    "value": 7.41,
+    "numerator": 72,
+    "denominator": 972,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_41",
+   "scope": {
+    "scope_id": "scope_336"
+   },
+   "spend_usd": 1453.08,
+   "qualifying_outcomes": 108,
+   "primary": {
+    "name": "max_confirmed_outcomes",
+    "unit": "count",
+    "value": 108,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_fold8_return_rate",
+    "unit": "percent",
+    "value": 7.63,
+    "numerator": 90,
+    "denominator": 1180,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_54",
+   "detail": "$160 budget, cutoff 2026-03-26, eligible fold8 return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_336",
+   "detail": "California placement, spend cap $160"
+  },
+  {
+   "source_id": "delivery_826",
+   "detail": "ad_42 spent $1453.08 in California"
+  },
+  {
+   "source_id": "outcome-report_1653",
+   "detail": "ad_42 produced 156 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_895",
+   "detail": "eligible fold8 return rate for ad_42 was 72 of 972 reviewed"
+  },
+  {
+   "source_id": "ad-limit_715",
+   "detail": "signed cap of $71 for ad_42 in California"
+  },
+  {
+   "source_id": "delivery_825",
+   "detail": "ad_41 spent $1453.08 in California"
+  },
+  {
+   "source_id": "outcome-report_1654",
+   "detail": "ad_41 produced 108 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_894",
+   "detail": "eligible fold8 return rate for ad_41 was 90 of 1180 reviewed"
+  },
+  {
+   "source_id": "ad-limit_713",
+   "detail": "signed cap of $150 for ad_41 in California"
+  },
+  {
+   "source_id": "ad_42",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_42 in California at $71: it has the most confirmed outcomes (156) among the ads that clear the limit. Add ad_41 in California at $89."
+}

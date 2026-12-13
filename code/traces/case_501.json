@@ -1,0 +1,119 @@
+{
+ "case_id": "case_501",
+ "as_of": "2026-09-18",
+ "budget_usd": "140",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_181",
+    "eligible": 1,
+    "cap": 140.0
+   },
+   {
+    "scope_id": "scope_182",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_164",
+   "scope": {
+    "scope_id": "scope_181"
+   },
+   "allocation_usd": 140
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_164",
+   "scope": {
+    "scope_id": "scope_181"
+   },
+   "spend_usd": 516.84,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.19,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 3.74,
+    "numerator": 12,
+    "denominator": 321,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_63",
+   "scope": {
+    "scope_id": "scope_181"
+   },
+   "spend_usd": 516.84,
+   "qualifying_outcomes": 78,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.63,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 3.66,
+    "numerator": 12,
+    "denominator": 328,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_501",
+   "detail": "$140 budget, cutoff 2026-09-18, install eligibility rejection rate limit at 5%"
+  },
+  {
+   "source_id": "scope_181",
+   "detail": "designated area A placement, spend cap $140"
+  },
+  {
+   "source_id": "delivery_606",
+   "detail": "ad_164 spent $516.84 in designated area A"
+  },
+  {
+   "source_id": "outcome-report_1268",
+   "detail": "ad_164 produced 162 outcomes in designated area A"
+  },
+  {
+   "source_id": "secondary-report_698",
+   "detail": "install eligibility rejection rate for ad_164 was 12 of 321 reviewed"
+  },
+  {
+   "source_id": "ad_164",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_501",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_164 in designated area A at $140, the best confirmed cost per outcome at $3.19 (162 outcomes on $516.84 of spend)."
+}

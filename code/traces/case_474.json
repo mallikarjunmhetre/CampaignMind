@@ -1,0 +1,119 @@
+{
+ "case_id": "case_474",
+ "as_of": "2026-06-20",
+ "budget_usd": "155",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_231",
+    "eligible": 1,
+    "cap": 155.0
+   },
+   {
+    "scope_id": "scope_232",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_182",
+   "scope": {
+    "scope_id": "scope_231"
+   },
+   "allocation_usd": 155
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_182",
+   "scope": {
+    "scope_id": "scope_231"
+   },
+   "spend_usd": 642.32,
+   "qualifying_outcomes": 176,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 6749.68,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "unit": "percent",
+    "value": 7.53,
+    "numerator": 56,
+    "denominator": 744,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_123",
+   "scope": {
+    "scope_id": "scope_231"
+   },
+   "spend_usd": 642.32,
+   "qualifying_outcomes": 104,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 3725.68,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "coastal_collection_return_rate",
+    "unit": "percent",
+    "value": 6.61,
+    "numerator": 40,
+    "denominator": 605,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_474",
+   "detail": "$155 budget, cutoff 2026-06-20, coastal collection return rate limit at 8%"
+  },
+  {
+   "source_id": "scope_231",
+   "detail": "New York placement, spend cap $155"
+  },
+  {
+   "source_id": "delivery_682",
+   "detail": "ad_182 spent $642.32 in New York"
+  },
+  {
+   "source_id": "outcome-report_1420",
+   "detail": "ad_182 produced 176 outcomes in New York"
+  },
+  {
+   "source_id": "secondary-report_778",
+   "detail": "coastal collection return rate for ad_182 was 56 of 744 reviewed"
+  },
+  {
+   "source_id": "ad_182",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_474",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_182 in New York at $155: 176 outcomes are worth $6749.68 net on $642.32 of spend."
+}

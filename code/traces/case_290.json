@@ -1,0 +1,123 @@
+{
+ "case_id": "case_290",
+ "as_of": "2026-05-06",
+ "budget_usd": "160",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_824",
+    "eligible": 1,
+    "cap": 160.0
+   },
+   {
+    "scope_id": "scope_825",
+    "eligible": 1,
+    "cap": 160.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_127",
+   "scope": {
+    "scope_id": "scope_824"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_127",
+   "scope": {
+    "scope_id": "scope_824"
+   },
+   "spend_usd": 1167.48,
+   "qualifying_outcomes": 216,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.41,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "unit": "percent",
+    "value": 6.38,
+    "numerator": 27,
+    "denominator": 423,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_128",
+   "scope": {
+    "scope_id": "scope_825"
+   },
+   "spend_usd": 1167.48,
+   "qualifying_outcomes": 162,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.21,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "unit": "percent",
+    "value": 7.59,
+    "numerator": 88,
+    "denominator": 1160,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_290",
+   "detail": "$160 budget, cutoff 2026-05-06, featured bar substitution rate limit at 10%"
+  },
+  {
+   "source_id": "scope_824",
+   "detail": "Northeast placement, spend cap $160"
+  },
+  {
+   "source_id": "scope_825",
+   "detail": "Midwest placement, spend cap $160"
+  },
+  {
+   "source_id": "delivery_1582",
+   "detail": "ad_127 spent $1167.48 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_3329",
+   "detail": "ad_127 produced 216 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1651",
+   "detail": "featured bar substitution rate for ad_127 was 27 of 423 reviewed"
+  },
+  {
+   "source_id": "ad-limit_254",
+   "detail": "signed cap of $160 for ad_127 in Northeast"
+  },
+  {
+   "source_id": "ad_127",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_127 in Northeast at $160, the best confirmed cost per outcome at $5.41 (216 outcomes on $1167.48 of spend)."
+}

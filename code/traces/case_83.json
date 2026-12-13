@@ -1,0 +1,119 @@
+{
+ "case_id": "case_83",
+ "as_of": "2026-04-22",
+ "budget_usd": "155",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_356",
+    "eligible": 1,
+    "cap": 155.0
+   },
+   {
+    "scope_id": "scope_357",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_356"
+   },
+   "allocation_usd": 77
+  }
+ ],
+ "unallocated_budget_usd": 78.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_76",
+   "scope": {
+    "scope_id": "scope_356"
+   },
+   "spend_usd": 764.64,
+   "qualifying_outcomes": 66,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 11.59,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "unit": "percent",
+    "value": 15.93,
+    "numerator": 72,
+    "denominator": 452,
+    "status": "confirmed",
+    "limit": 18.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_75",
+   "scope": {
+    "scope_id": "scope_356"
+   },
+   "spend_usd": 643.86,
+   "qualifying_outcomes": null,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": null,
+    "status": "pending"
+   },
+   "secondary": {
+    "name": "dealer_no_show_rate",
+    "unit": "percent",
+    "value": 15.57,
+    "numerator": 19,
+    "denominator": 122,
+    "status": "confirmed",
+    "limit": 18.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_83",
+   "detail": "$155 budget, cutoff 2026-04-22, dealer no show rate limit at 18%"
+  },
+  {
+   "source_id": "scope_356",
+   "detail": "Greater London placement, spend cap $155"
+  },
+  {
+   "source_id": "delivery_856",
+   "detail": "ad_76 spent $764.64 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_1723",
+   "detail": "ad_76 produced 66 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_925",
+   "detail": "dealer no show rate for ad_76 was 72 of 452 reviewed"
+  },
+  {
+   "source_id": "ad-limit_76",
+   "detail": "signed cap of $77 for ad_76 in Greater London"
+  },
+  {
+   "source_id": "ad_76",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_76 in Greater London at $77, the best confirmed cost per outcome at $11.59 (66 outcomes on $764.64 of spend). The remaining $78 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

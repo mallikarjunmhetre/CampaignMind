@@ -1,0 +1,119 @@
+{
+ "case_id": "case_638",
+ "as_of": "2026-05-22",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1453",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_1454",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 4,
+  "secondary_reports_seen": 4,
+  "ad_limits_seen": 0,
+  "tests_seen": 3,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_188",
+   "scope": {
+    "scope_id": "scope_1453"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_188",
+   "scope": {
+    "scope_id": "scope_1453"
+   },
+   "spend_usd": 115.62,
+   "qualifying_outcomes": 27,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.28,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "unit": "percent",
+    "value": 8.41,
+    "numerator": 9,
+    "denominator": 107,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_71",
+   "scope": {
+    "scope_id": "scope_1453"
+   },
+   "spend_usd": 115.62,
+   "qualifying_outcomes": 16,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.23,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "invalid_campaign_code_rate",
+    "unit": "percent",
+    "value": 9.17,
+    "numerator": 10,
+    "denominator": 109,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_638",
+   "detail": "$150 budget, cutoff 2026-05-22, invalid campaign code rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1453",
+   "detail": "Nashik placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_2469",
+   "detail": "ad_188 spent $115.62 in Nashik"
+  },
+  {
+   "source_id": "outcome-report_5174",
+   "detail": "ad_188 produced 27 outcomes in Nashik"
+  },
+  {
+   "source_id": "secondary-report_2480",
+   "detail": "invalid campaign code rate for ad_188 was 9 of 107 reviewed"
+  },
+  {
+   "source_id": "ad_188",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_638",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_188 in Nashik at $150, the best confirmed cost per outcome at $4.28 (27 outcomes on $115.62 of spend)."
+}

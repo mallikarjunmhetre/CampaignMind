@@ -1,0 +1,120 @@
+{
+ "case_id": "case_142",
+ "as_of": "2026-05-09",
+ "budget_usd": "160",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1135",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_1136",
+    "eligible": 1,
+    "cap": 160.0
+   },
+   {
+    "scope_id": "scope_1137",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_127",
+   "scope": {
+    "scope_id": "scope_1136"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_127",
+   "scope": {
+    "scope_id": "scope_1136"
+   },
+   "spend_usd": 1563.3,
+   "qualifying_outcomes": 330,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.74,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "unit": "percent",
+    "value": 8.11,
+    "numerator": 45,
+    "denominator": 555,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_128",
+   "scope": {
+    "scope_id": "scope_1136"
+   },
+   "spend_usd": 1563.3,
+   "qualifying_outcomes": 270,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 5.79,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "unit": "percent",
+    "value": 7.81,
+    "numerator": 75,
+    "denominator": 960,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_142",
+   "detail": "$160 budget, cutoff 2026-05-09, featured bar substitution rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1136",
+   "detail": "Northeast placement, spend cap $160"
+  },
+  {
+   "source_id": "delivery_2036",
+   "detail": "ad_127 spent $1563.3 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_4279",
+   "detail": "ad_127 produced 330 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_2095",
+   "detail": "featured bar substitution rate for ad_127 was 45 of 555 reviewed"
+  },
+  {
+   "source_id": "ad_127",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_127 in Northeast at $160, the best confirmed cost per outcome at $4.74 (330 outcomes on $1563.3 of spend)."
+}

@@ -1,0 +1,120 @@
+{
+ "case_id": "case_217",
+ "as_of": "2026-08-29",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1171",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_1172",
+    "eligible": 1,
+    "cap": 120.0
+   },
+   {
+    "scope_id": "scope_1173",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope": {
+    "scope_id": "scope_1172"
+   },
+   "allocation_usd": 120
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_131",
+   "scope": {
+    "scope_id": "scope_1172"
+   },
+   "spend_usd": 516.88,
+   "qualifying_outcomes": 72,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 7.18,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "unit": "percent",
+    "value": 8.33,
+    "numerator": 16,
+    "denominator": 192,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_132",
+   "scope": {
+    "scope_id": "scope_1172"
+   },
+   "spend_usd": 516.88,
+   "qualifying_outcomes": 56,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.23,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "first_sandbox_publish_failure_rate",
+    "unit": "percent",
+    "value": 7.69,
+    "numerator": 16,
+    "denominator": 208,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_217",
+   "detail": "$120 budget, cutoff 2026-08-29, first sandbox publish failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1172",
+   "detail": "Texas placement, spend cap $120"
+  },
+  {
+   "source_id": "delivery_2086",
+   "detail": "ad_131 spent $516.88 in Texas"
+  },
+  {
+   "source_id": "outcome-report_4383",
+   "detail": "ad_131 produced 72 outcomes in Texas"
+  },
+  {
+   "source_id": "secondary-report_2137",
+   "detail": "first sandbox publish failure rate for ad_131 was 16 of 192 reviewed"
+  },
+  {
+   "source_id": "ad_131",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_131 in Texas at $120, the best confirmed cost per outcome at $7.18 (72 outcomes on $516.88 of spend)."
+}

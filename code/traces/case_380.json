@@ -1,0 +1,119 @@
+{
+ "case_id": "case_380",
+ "as_of": "2026-12-11",
+ "budget_usd": "135",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_521",
+    "eligible": 1,
+    "cap": 135.0
+   },
+   {
+    "scope_id": "scope_522",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_521"
+   },
+   "allocation_usd": 135
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_21",
+   "scope": {
+    "scope_id": "scope_521"
+   },
+   "spend_usd": 538.79,
+   "qualifying_outcomes": 56,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.62,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "approved_poster_share_of_qr_entries",
+    "unit": "percent",
+    "value": 88.33,
+    "numerator": 106,
+    "denominator": 120,
+    "status": "confirmed",
+    "limit": 85.0,
+    "operator": ">=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_23",
+   "scope": {
+    "scope_id": "scope_521"
+   },
+   "spend_usd": 538.79,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.41,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "approved_poster_share_of_qr_entries",
+    "unit": "percent",
+    "value": 81.67,
+    "numerator": 98,
+    "denominator": 120,
+    "status": "confirmed",
+    "limit": 85.0,
+    "operator": ">=",
+    "meets_limit": false
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_380",
+   "detail": "$135 budget, cutoff 2026-12-11, approved poster share of qr entries limit at 85%"
+  },
+  {
+   "source_id": "scope_521",
+   "detail": "Greater London placement, spend cap $135"
+  },
+  {
+   "source_id": "delivery_1107",
+   "detail": "ad_21 spent $538.79 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_2306",
+   "detail": "ad_21 produced 56 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_2513",
+   "detail": "approved poster share of qr entries for ad_21 was 106 of 120 reviewed"
+  },
+  {
+   "source_id": "secondary-report_2514",
+   "detail": "ad_23 in Greater London reached 81.67% against the 85% limit"
+  },
+  {
+   "source_id": "ad_21",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_21 in Greater London at $135, the best confirmed cost per outcome at $9.62 (56 outcomes on $538.79 of spend). ad_23 in Greater London is out: 81.67%, below the 85% minimum."
+}

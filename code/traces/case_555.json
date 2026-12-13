@@ -1,0 +1,114 @@
+{
+ "case_id": "case_555",
+ "as_of": "2026-09-15",
+ "budget_usd": "140",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_619",
+    "eligible": 1,
+    "cap": 140.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_619"
+   },
+   "allocation_usd": 70
+  }
+ ],
+ "unallocated_budget_usd": 70.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_64",
+   "scope": {
+    "scope_id": "scope_619"
+   },
+   "spend_usd": 110.92,
+   "qualifying_outcomes": 12,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 9.24,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 2.0,
+    "numerator": 2,
+    "denominator": 100,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_63",
+   "scope": {
+    "scope_id": "scope_619"
+   },
+   "spend_usd": 110.92,
+   "qualifying_outcomes": null,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": null,
+    "status": "pending"
+   },
+   "secondary": {
+    "name": "install_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 2.31,
+    "numerator": 3,
+    "denominator": 130,
+    "status": "confirmed",
+    "limit": 5.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_555",
+   "detail": "$140 budget, cutoff 2026-09-15, install eligibility rejection rate limit at 5%"
+  },
+  {
+   "source_id": "scope_619",
+   "detail": "designated area A placement, spend cap $140"
+  },
+  {
+   "source_id": "delivery_1258",
+   "detail": "ad_64 spent $110.92 in designated area A"
+  },
+  {
+   "source_id": "outcome-report_2638",
+   "detail": "ad_64 produced 12 outcomes in designated area A"
+  },
+  {
+   "source_id": "secondary-report_1327",
+   "detail": "install eligibility rejection rate for ad_64 was 2 of 100 reviewed"
+  },
+  {
+   "source_id": "ad-limit_120",
+   "detail": "signed cap of $70 for ad_64 in designated area A"
+  },
+  {
+   "source_id": "ad_64",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_64 in designated area A at $70, the best confirmed cost per outcome at $9.24 (12 outcomes on $110.92 of spend). The remaining $70 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

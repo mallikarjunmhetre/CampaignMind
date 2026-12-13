@@ -1,0 +1,115 @@
+{
+ "case_id": "case_497",
+ "as_of": "2026-02-08",
+ "budget_usd": "145",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_581",
+    "eligible": 1,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_582",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_581"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_113",
+   "scope": {
+    "scope_id": "scope_581"
+   },
+   "spend_usd": 680.48,
+   "qualifying_outcomes": 152,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.48,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "unit": "percent",
+    "value": 10.0,
+    "numerator": 80,
+    "denominator": 800,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_114",
+   "scope": {
+    "scope_id": "scope_581"
+   },
+   "spend_usd": 680.48,
+   "qualifying_outcomes": 112,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.08,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "post_publish_verification_failure_rate",
+    "unit": "percent",
+    "value": 8.0,
+    "numerator": 40,
+    "denominator": 500,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_497",
+   "detail": "$145 budget, cutoff 2026-02-08, post publish verification failure rate limit at 10%"
+  },
+  {
+   "source_id": "scope_581",
+   "detail": "Northeast placement, spend cap none stated"
+  },
+  {
+   "source_id": "delivery_1198",
+   "detail": "ad_113 spent $680.48 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_2506",
+   "detail": "ad_113 produced 152 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1267",
+   "detail": "post publish verification failure rate for ad_113 was 80 of 800 reviewed"
+  },
+  {
+   "source_id": "ad_113",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_113 in Northeast at $145, the best confirmed cost per outcome at $4.48 (152 outcomes on $680.48 of spend)."
+}

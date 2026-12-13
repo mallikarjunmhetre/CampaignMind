@@ -1,0 +1,114 @@
+{
+ "case_id": "case_559",
+ "as_of": "2026-12-16",
+ "budget_usd": "125",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_622",
+    "eligible": 1,
+    "cap": 125.0
+   }
+  ],
+  "deliveries_before_cutoff": 2,
+  "outcome_reports_seen": 2,
+  "secondary_reports_seen": 2,
+  "ad_limits_seen": 1,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_622"
+   },
+   "allocation_usd": 62
+  }
+ ],
+ "unallocated_budget_usd": 63.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_622"
+   },
+   "spend_usd": 115.06,
+   "qualifying_outcomes": 13,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 222.94,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 5.68,
+    "numerator": 5,
+    "denominator": 88,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_622"
+   },
+   "spend_usd": 115.06,
+   "qualifying_outcomes": null,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": null,
+    "status": "pending"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 6.06,
+    "numerator": 6,
+    "denominator": 99,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_559",
+   "detail": "$125 budget, cutoff 2026-12-16, late gift delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_622",
+   "detail": "Northeast placement, spend cap $125"
+  },
+  {
+   "source_id": "delivery_1263",
+   "detail": "ad_51 spent $115.06 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_2650",
+   "detail": "ad_51 produced 13 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1332",
+   "detail": "late gift delivery rate for ad_51 was 5 of 88 reviewed"
+  },
+  {
+   "source_id": "ad-limit_121",
+   "detail": "signed cap of $62 for ad_51 in Northeast"
+  },
+  {
+   "source_id": "ad_51",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_51 in Northeast at $62: 13 outcomes are worth $222.94 net on $115.06 of spend. The remaining $63 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

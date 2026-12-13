@@ -1,0 +1,115 @@
+{
+ "case_id": "case_407",
+ "as_of": "2026-12-18",
+ "budget_usd": "125",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1279",
+    "eligible": 1,
+    "cap": 125.0
+   },
+   {
+    "scope_id": "scope_1280",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_1279"
+   },
+   "allocation_usd": 125
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_50",
+   "scope": {
+    "scope_id": "scope_1279"
+   },
+   "spend_usd": 686.49,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 1315.51,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 5.77,
+    "numerator": 21,
+    "denominator": 364,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_51",
+   "scope": {
+    "scope_id": "scope_1279"
+   },
+   "spend_usd": 686.49,
+   "qualifying_outcomes": 77,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 1315.51,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "late_gift_delivery_rate",
+    "unit": "percent",
+    "value": 4.92,
+    "numerator": 21,
+    "denominator": 427,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_407",
+   "detail": "$125 budget, cutoff 2026-12-18, late gift delivery rate limit at 8%"
+  },
+  {
+   "source_id": "scope_1279",
+   "detail": "Northeast placement, spend cap $125"
+  },
+  {
+   "source_id": "delivery_2235",
+   "detail": "ad_50 spent $686.49 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_4697",
+   "detail": "ad_50 produced 77 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_2263",
+   "detail": "late gift delivery rate for ad_50 was 21 of 364 reviewed"
+  },
+  {
+   "source_id": "ad_50",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_50 in Northeast at $125: 77 outcomes are worth $1315.51 net on $686.49 of spend."
+}

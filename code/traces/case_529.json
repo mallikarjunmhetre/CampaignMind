@@ -1,0 +1,167 @@
+{
+ "case_id": "case_529",
+ "as_of": "2026-09-24",
+ "budget_usd": "125",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_994",
+    "eligible": 1,
+    "cap": 62.0
+   },
+   {
+    "scope_id": "scope_995",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_994"
+   },
+   "allocation_usd": 62
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_995"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 28.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_994"
+   },
+   "spend_usd": 637.0,
+   "qualifying_outcomes": 200,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.19,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 7.5,
+    "numerator": 69,
+    "denominator": 920,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_93",
+   "scope": {
+    "scope_id": "scope_995"
+   },
+   "spend_usd": 676.8,
+   "qualifying_outcomes": 110,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.15,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 4.76,
+    "numerator": 10,
+    "denominator": 210,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_92",
+   "scope": {
+    "scope_id": "scope_994"
+   },
+   "spend_usd": 637.0,
+   "qualifying_outcomes": 140,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.55,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_air_monarch_iv_return_rate",
+    "unit": "percent",
+    "value": 6.67,
+    "numerator": 30,
+    "denominator": 450,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_529",
+   "detail": "$125 budget, cutoff 2026-09-24, eligible air monarch iv return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_994",
+   "detail": "California placement, spend cap $62"
+  },
+  {
+   "source_id": "scope_995",
+   "detail": "New York placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1827",
+   "detail": "ad_93 spent $637 in California"
+  },
+  {
+   "source_id": "outcome-report_3839",
+   "detail": "ad_93 produced 200 outcomes in California"
+  },
+  {
+   "source_id": "secondary-report_1896",
+   "detail": "eligible air monarch iv return rate for ad_93 was 69 of 920 reviewed"
+  },
+  {
+   "source_id": "ad-limit_413",
+   "detail": "signed cap of $62 for ad_93 in California"
+  },
+  {
+   "source_id": "delivery_1828",
+   "detail": "ad_93 spent $676.8 in New York"
+  },
+  {
+   "source_id": "outcome-report_3841",
+   "detail": "ad_93 produced 110 outcomes in New York"
+  },
+  {
+   "source_id": "secondary-report_1897",
+   "detail": "eligible air monarch iv return rate for ad_93 was 10 of 210 reviewed"
+  },
+  {
+   "source_id": "ad_93",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_93 in California at $62, the best confirmed cost per outcome at $3.19 (200 outcomes on $637 of spend). Add ad_93 in New York at $35. The remaining $28 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

@@ -1,0 +1,167 @@
+{
+ "case_id": "case_37",
+ "as_of": "2026-10-15",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_655",
+    "eligible": 1,
+    "cap": 65.0
+   },
+   {
+    "scope_id": "scope_656",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_655"
+   },
+   "allocation_usd": 65
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_656"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 30.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_655"
+   },
+   "spend_usd": 1045.0,
+   "qualifying_outcomes": 154,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.79,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 7.91,
+    "numerator": 88,
+    "denominator": 1112,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_98",
+   "scope": {
+    "scope_id": "scope_656"
+   },
+   "spend_usd": 1110.34,
+   "qualifying_outcomes": 55,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 20.19,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 6.25,
+    "numerator": 22,
+    "denominator": 352,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_97",
+   "scope": {
+    "scope_id": "scope_655"
+   },
+   "spend_usd": 1045.0,
+   "qualifying_outcomes": 88,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 11.88,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 5.88,
+    "numerator": 33,
+    "denominator": 561,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_37",
+   "detail": "$130 budget, cutoff 2026-10-15, seven day uninstall rate limit at 10%"
+  },
+  {
+   "source_id": "scope_655",
+   "detail": "Colorado placement, spend cap $65"
+  },
+  {
+   "source_id": "scope_656",
+   "detail": "Texas placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1314",
+   "detail": "ad_98 spent $1045 in Colorado"
+  },
+  {
+   "source_id": "outcome-report_2768",
+   "detail": "ad_98 produced 154 outcomes in Colorado"
+  },
+  {
+   "source_id": "secondary-report_1383",
+   "detail": "seven day uninstall rate for ad_98 was 88 of 1112 reviewed"
+  },
+  {
+   "source_id": "ad-limit_131",
+   "detail": "signed cap of $65 for ad_98 in Colorado"
+  },
+  {
+   "source_id": "delivery_1316",
+   "detail": "ad_98 spent $1110.34 in Texas"
+  },
+  {
+   "source_id": "outcome-report_2772",
+   "detail": "ad_98 produced 55 outcomes in Texas"
+  },
+  {
+   "source_id": "secondary-report_1385",
+   "detail": "seven day uninstall rate for ad_98 was 22 of 352 reviewed"
+  },
+  {
+   "source_id": "ad_98",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_98 in Colorado at $65, the best confirmed cost per outcome at $6.79 (154 outcomes on $1045 of spend). Add ad_98 in Texas at $35. The remaining $30 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

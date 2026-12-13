@@ -1,0 +1,119 @@
+{
+ "case_id": "case_291",
+ "as_of": "2026-05-07",
+ "budget_usd": "160",
+ "objective": "net_value",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_475",
+    "eligible": 1,
+    "cap": 160.0
+   },
+   {
+    "scope_id": "scope_476",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_128",
+   "scope": {
+    "scope_id": "scope_475"
+   },
+   "allocation_usd": 160
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_128",
+   "scope": {
+    "scope_id": "scope_475"
+   },
+   "spend_usd": 1059.52,
+   "qualifying_outcomes": 242,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 88.4,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "unit": "percent",
+    "value": 7.46,
+    "numerator": 55,
+    "denominator": 737,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_127",
+   "scope": {
+    "scope_id": "scope_475"
+   },
+   "spend_usd": 1059.52,
+   "qualifying_outcomes": 308,
+   "primary": {
+    "name": "net_value",
+    "unit": "USD",
+    "value": 49.3,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "featured_bar_substitution_rate",
+    "unit": "percent",
+    "value": 7.69,
+    "numerator": 75,
+    "denominator": 975,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_291",
+   "detail": "$160 budget, cutoff 2026-05-07, featured bar substitution rate limit at 10%"
+  },
+  {
+   "source_id": "scope_475",
+   "detail": "Northeast placement, spend cap $160"
+  },
+  {
+   "source_id": "delivery_1038",
+   "detail": "ad_128 spent $1059.52 in Northeast"
+  },
+  {
+   "source_id": "outcome-report_2145",
+   "detail": "ad_128 produced 242 outcomes in Northeast"
+  },
+  {
+   "source_id": "secondary-report_1107",
+   "detail": "featured bar substitution rate for ad_128 was 55 of 737 reviewed"
+  },
+  {
+   "source_id": "ad-limit_763",
+   "detail": "signed cap of $160 for ad_128 in Northeast"
+  },
+  {
+   "source_id": "ad_128",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_128 in Northeast at $160: 242 outcomes are worth $88.4 net on $1059.52 of spend."
+}

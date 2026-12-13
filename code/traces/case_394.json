@@ -1,0 +1,128 @@
+{
+ "case_id": "case_394",
+ "as_of": "2026-06-05",
+ "budget_usd": "130",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_895",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_896",
+    "eligible": 1,
+    "cap": 130.0
+   },
+   {
+    "scope_id": "scope_897",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 6,
+  "outcome_reports_seen": 6,
+  "secondary_reports_seen": 6,
+  "ad_limits_seen": 2,
+  "tests_seen": 2,
+  "video_segments_seen": 6
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_193",
+   "scope": {
+    "scope_id": "scope_896"
+   },
+   "allocation_usd": 130
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_193",
+   "scope": {
+    "scope_id": "scope_896"
+   },
+   "spend_usd": 593.44,
+   "qualifying_outcomes": 38,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 15.62,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 6.54,
+    "numerator": 35,
+    "denominator": 535,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_192",
+   "scope": {
+    "scope_id": "scope_896"
+   },
+   "spend_usd": 593.44,
+   "qualifying_outcomes": 28,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 21.19,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "seven_day_uninstall_rate",
+    "unit": "percent",
+    "value": 5.13,
+    "numerator": 16,
+    "denominator": 312,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_394",
+   "detail": "$130 budget, cutoff 2026-06-05, seven day uninstall rate limit at 10%"
+  },
+  {
+   "source_id": "scope_896",
+   "detail": "Seattle placement, spend cap $130"
+  },
+  {
+   "source_id": "delivery_1690",
+   "detail": "ad_193 spent $593.44 in Seattle"
+  },
+  {
+   "source_id": "outcome-report_5221",
+   "detail": "ad_193 produced 38 outcomes in Seattle"
+  },
+  {
+   "source_id": "secondary-report_1759",
+   "detail": "seven day uninstall rate for ad_193 was 35 of 535 reviewed"
+  },
+  {
+   "source_id": "ad-limit_778",
+   "detail": "signed cap of $130 for ad_193 in Seattle"
+  },
+  {
+   "source_id": "video-segment_515",
+   "detail": "creative detail behind the video opening recommendation"
+  },
+  {
+   "source_id": "ab-test_394",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_193 in Seattle at $130, the best confirmed cost per outcome at $15.62 (38 outcomes on $593.44 of spend)."
+}

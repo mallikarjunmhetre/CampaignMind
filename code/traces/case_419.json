@@ -1,0 +1,167 @@
+{
+ "case_id": "case_419",
+ "as_of": "2026-01-28",
+ "budget_usd": "120",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_906",
+    "eligible": 1,
+    "cap": 60.0
+   },
+   {
+    "scope_id": "scope_907",
+    "eligible": 1,
+    "cap": 35.0
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 2,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_01",
+   "scope": {
+    "scope_id": "scope_906"
+   },
+   "allocation_usd": 60
+  },
+  {
+   "ad_variant_id": "ad_05",
+   "scope": {
+    "scope_id": "scope_907"
+   },
+   "allocation_usd": 35
+  }
+ ],
+ "unallocated_budget_usd": 25.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_01",
+   "scope": {
+    "scope_id": "scope_906"
+   },
+   "spend_usd": 224.19,
+   "qualifying_outcomes": 63,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.56,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 9.46,
+    "numerator": 35,
+    "denominator": 370,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_05",
+   "scope": {
+    "scope_id": "scope_907"
+   },
+   "spend_usd": 238.2,
+   "qualifying_outcomes": 36,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.62,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 9.73,
+    "numerator": 22,
+    "denominator": 226,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_05",
+   "scope": {
+    "scope_id": "scope_906"
+   },
+   "spend_usd": 224.19,
+   "qualifying_outcomes": 45,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.98,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "kit_eligibility_rejection_rate",
+    "unit": "percent",
+    "value": 9.38,
+    "numerator": 21,
+    "denominator": 224,
+    "status": "confirmed",
+    "limit": 12.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_419",
+   "detail": "$120 budget, cutoff 2026-01-28, kit eligibility rejection rate limit at 12%"
+  },
+  {
+   "source_id": "scope_906",
+   "detail": "New York City placement, spend cap $60"
+  },
+  {
+   "source_id": "scope_907",
+   "detail": "Chicago placement, spend cap $35"
+  },
+  {
+   "source_id": "delivery_1702",
+   "detail": "ad_01 spent $224.19 in New York City"
+  },
+  {
+   "source_id": "outcome-report_3577",
+   "detail": "ad_01 produced 63 outcomes in New York City"
+  },
+  {
+   "source_id": "secondary-report_1771",
+   "detail": "kit eligibility rejection rate for ad_01 was 35 of 370 reviewed"
+  },
+  {
+   "source_id": "ad-limit_332",
+   "detail": "signed cap of $60 for ad_01 in New York City"
+  },
+  {
+   "source_id": "delivery_1704",
+   "detail": "ad_05 spent $238.2 in Chicago"
+  },
+  {
+   "source_id": "outcome-report_3581",
+   "detail": "ad_05 produced 36 outcomes in Chicago"
+  },
+  {
+   "source_id": "secondary-report_1773",
+   "detail": "kit eligibility rejection rate for ad_05 was 22 of 226 reviewed"
+  },
+  {
+   "source_id": "ad_01",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_01 in New York City at $60, the best confirmed cost per outcome at $3.56 (63 outcomes on $224.19 of spend). Add ad_05 in Chicago at $35. The remaining $25 stays unallocated: every eligible placement is at its cap or has no settled result."
+}

@@ -1,0 +1,119 @@
+{
+ "case_id": "case_415",
+ "as_of": "2026-12-19",
+ "budget_usd": "145",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_185",
+    "eligible": 1,
+    "cap": 145.0
+   },
+   {
+    "scope_id": "scope_186",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 3,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 2,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_166",
+   "scope": {
+    "scope_id": "scope_185"
+   },
+   "allocation_usd": 145
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_166",
+   "scope": {
+    "scope_id": "scope_185"
+   },
+   "spend_usd": 584.94,
+   "qualifying_outcomes": 138,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.24,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "unit": "percent",
+    "value": 6.6,
+    "numerator": 42,
+    "denominator": 636,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_67",
+   "scope": {
+    "scope_id": "scope_185"
+   },
+   "spend_usd": 584.94,
+   "qualifying_outcomes": 84,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 6.96,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "stock_related_cancellation_rate",
+    "unit": "percent",
+    "value": 7.29,
+    "numerator": 42,
+    "denominator": 576,
+    "status": "confirmed",
+    "limit": 8.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_415",
+   "detail": "$145 budget, cutoff 2026-12-19, stock related cancellation rate limit at 8%"
+  },
+  {
+   "source_id": "scope_185",
+   "detail": "Greater London placement, spend cap $145"
+  },
+  {
+   "source_id": "delivery_612",
+   "detail": "ad_166 spent $584.94 in Greater London"
+  },
+  {
+   "source_id": "outcome-report_1280",
+   "detail": "ad_166 produced 138 outcomes in Greater London"
+  },
+  {
+   "source_id": "secondary-report_704",
+   "detail": "stock related cancellation rate for ad_166 was 42 of 636 reviewed"
+  },
+  {
+   "source_id": "ad_166",
+   "detail": "creative detail behind the primary copy recommendation"
+  },
+  {
+   "source_id": "ab-test_415",
+   "detail": "completed comparison behind today's split"
+  }
+ ],
+ "rationale": "Fund ad_166 in Greater London at $145, the best confirmed cost per outcome at $4.24 (138 outcomes on $584.94 of spend)."
+}

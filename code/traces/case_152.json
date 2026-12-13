@@ -1,0 +1,120 @@
+{
+ "case_id": "case_152",
+ "as_of": "2026-05-17",
+ "budget_usd": "150",
+ "objective": "cost_per_outcome",
+ "retrieved": {
+  "scopes": [
+   {
+    "scope_id": "scope_1138",
+    "eligible": 0,
+    "cap": null
+   },
+   {
+    "scope_id": "scope_1139",
+    "eligible": 1,
+    "cap": 150.0
+   },
+   {
+    "scope_id": "scope_1140",
+    "eligible": 0,
+    "cap": null
+   }
+  ],
+  "deliveries_before_cutoff": 4,
+  "outcome_reports_seen": 3,
+  "secondary_reports_seen": 3,
+  "ad_limits_seen": 0,
+  "tests_seen": 0,
+  "video_segments_seen": 0
+ },
+ "allocations": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1139"
+   },
+   "allocation_usd": 150
+  }
+ ],
+ "unallocated_budget_usd": 0.0,
+ "decision_metrics": [
+  {
+   "ad_variant_id": "ad_33",
+   "scope": {
+    "scope_id": "scope_1139"
+   },
+   "spend_usd": 328.55,
+   "qualifying_outcomes": 100,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 3.29,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 6.06,
+    "numerator": 10,
+    "denominator": 165,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  },
+  {
+   "ad_variant_id": "ad_34",
+   "scope": {
+    "scope_id": "scope_1139"
+   },
+   "spend_usd": 328.55,
+   "qualifying_outcomes": 80,
+   "primary": {
+    "name": "cost_per_outcome",
+    "unit": "USD",
+    "value": 4.11,
+    "status": "confirmed"
+   },
+   "secondary": {
+    "name": "eligible_case_return_rate",
+    "unit": "percent",
+    "value": 6.82,
+    "numerator": 15,
+    "denominator": 220,
+    "status": "confirmed",
+    "limit": 10.0,
+    "operator": "<=",
+    "meets_limit": true
+   }
+  }
+ ],
+ "evidence_refs": [
+  {
+   "source_id": "case_152",
+   "detail": "$150 budget, cutoff 2026-05-17, eligible case return rate limit at 10%"
+  },
+  {
+   "source_id": "scope_1139",
+   "detail": "Mumbai placement, spend cap $150"
+  },
+  {
+   "source_id": "delivery_2040",
+   "detail": "ad_33 spent $328.55 in Mumbai"
+  },
+  {
+   "source_id": "outcome-report_4287",
+   "detail": "ad_33 produced 100 outcomes in Mumbai"
+  },
+  {
+   "source_id": "secondary-report_2098",
+   "detail": "eligible case return rate for ad_33 was 10 of 165 reviewed"
+  },
+  {
+   "source_id": "ad_33",
+   "detail": "creative detail behind the primary copy recommendation"
+  }
+ ],
+ "rationale": "Fund ad_33 in Mumbai at $150, the best confirmed cost per outcome at $3.29 (100 outcomes on $328.55 of spend)."
+}
